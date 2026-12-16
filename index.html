@@ -576,7 +576,7 @@ Kenapa alat lama itu berguna untuk memahami animasi 3D? Film digital juga terdir
           <path d="M42 61L77 56M138 61L103 48" fill="none" stroke="#147565" stroke-width="2" stroke-dasharray="4 3"/>`
           + fig.dot(42, 61, 5) + fig.dot(77, 56, 4) + fig.dot(138, 61, 5) + fig.dot(103, 48, 4)],
       ], 'Bola berganti posisi di halaman, di balik celah tabung, atau pada pantulan cermin. Ketiganya mengandalkan urutan gambar.', 2],
-      ['Dari komputer ke film 3D', `Saat memilih bagian model di layar, kamu bisa mengarahkan tetikus, lalu mengekliknya. Douglas Engelbart memperagakan penggunaan tetikus pada 1968. Pada 1984, Wavefront Technologies mulai mengembangkan perangkat lunak 3D komersial. Industri animasi komputer dan efek visual berkembang pesat dari akhir 1980-an hingga 1990-an.
+      ['Dari komputer ke film 3D', `Untuk memilih bagian model, gerakkan mouse sampai kursor menunjuk bagian itu, lalu klik. Douglas Engelbart memperagakan cara menggunakan mouse pada 1968. Pada 1984, Wavefront Technologies mulai mengembangkan software 3D komersial. Industri animasi komputer dan efek visual berkembang pesat dari akhir 1980-an hingga 1990-an.
 
 Pada 1995, Pixar merilis Toy Story, film panjang pertama yang seluruhnya memakai animasi komputer 3D. Itulah contoh **fully animated film**. Kalau film merekam pemeran sungguhan lalu menambahkan kota digital ke latarnya, itu contoh **film efek visual**.
 
@@ -772,25 +772,25 @@ Hubungan serupa dipakai pada **skeleton**, rangka digital dengan ruas yang bisa 
     title: 'Modeling di Blender',
     source: 'Blender Guide, hlm. 13–40 dan 56–106; Low Poly 3D Modeling in Blender, Bab 3–4; PPT Lecture 2, hlm. 13–14.',
     lessons: [
-      ['Geser, putar, dan ubah ukuran', `Di Blender, buka File, New, lalu General untuk mendapat kubus awal. Arahkan kursor ke **Viewport**, area besar tempat model terlihat. Seret sambil menahan tombol tengah tetikus untuk mengitari kubus. Klik kiri kubus: garis jingganya menandakan kubus terpilih.
+      ['Geser, putar, dan ubah ukuran', `Di Blender, pilih File → New → General untuk memulai dengan kubus bawaan. Arahkan kursor ke **Viewport**, area kerja tempat kamu melihat model. Tekan dan tahan **tombol tengah mouse|Middle mouse button** (biasanya roda scroll), lalu gerakkan mouse untuk melihat sisi lain kubus. Klik kiri pada kubus. Garis jingga di sekelilingnya menandakan kubus sudah terpilih.
 
 Pada **Object Mode**, tiga **transformasi** berlaku untuk benda utuh: G menggeser, R memutar, dan S mengubah ukuran. Tekan nama sumbu setelah perintah untuk membatasi arahnya. Akhiri dengan Enter atau batalkan perintah yang belum selesai dengan Esc.
 
 Coba G, X, 2, Enter: kubus bergeser dua unit ke arah X. R, Z, 45, Enter memutarnya 45 derajat terhadap Z. S, Z, 2, Enter menggandakan tinggi tanpa mengubah lebar dan kedalaman.`, null,
-        'Coba Geser, Putar, dan Skala satu per satu. Tarik penggeser Transformasi dan perhatikan apakah posisi, arah hadap, atau ukuran kubus yang berubah.', 0],
-      ['Pindah pandangan, bukan benda', `Kalau kubus menutupi bagian yang mau dilihat, ubah pandanganmu dulu. Tahan tombol tengah tetikus lalu seret untuk mengitari model. Tambahkan Shift saat menyeret untuk **pan**, yaitu menggeser pandangan ke samping. Putar roda tetikus untuk **zoom**, atau mendekat dan menjauh.
+        'Coba Geser, Putar, dan Skala satu per satu. Geser slider Transformasi dan perhatikan apa yang berubah: posisi, arah hadap, atau ukuran kubus?', 0],
+      ['Cara melihat kubus dari berbagai sisi', `Untuk **orbit**, tahan **tombol tengah mouse|Middle mouse button** sambil menggerakkan mouse. Kamu bisa melihat sisi belakang kubus tanpa memutar kubusnya. Tahan juga Shift untuk **pan**, yaitu menggeser tampilan. Untuk **zoom**, cukup **scroll** ke atas atau ke bawah tanpa menekan tombol tengah.
 
-Coba lihat dari atas dengan tombol 7 pada papan angka. Tombol 5 pada papan angka berganti antara **perspektif**, yang membuat benda jauh tampak lebih kecil, dan **ortografis**, yang tidak mengecilkan benda karena jarak. Tanpa papan angka, cari tampilan atas lewat menu View di Viewport.
+Punya **numpad**, deretan tombol angka di sisi kanan keyboard? Tekan Numpad 7 untuk melihat dari atas. Numpad 5 berganti antara tampilan **perspektif** dan **ortografis**. Di tampilan perspektif, objek yang jauh terlihat lebih kecil. Di tampilan ortografis, jarak tidak memengaruhi ukuran objek di layar. Kalau keyboard kamu tidak punya numpad, pilih View → Viewpoint → Top di Viewport untuk melihat dari atas.
 
 Tekan N di Viewport untuk membuka panel samping. Setelah berputar mengelilingi kubus, letak, rotasi, dan skalanya tetap. Yang berubah hanya cara kamu melihat kubus.`, () => [
-        ['Mengitari benda', `<path d="M19 76Q24 45 66 37Q110 29 150 57Q169 76 148 91Q109 111 58 103Q22 97 19 76Z" fill="none" stroke="#3888e8" stroke-width="2.5" stroke-dasharray="6 3"/>`
+        ['Orbit', `<path d="M19 76Q24 45 66 37Q110 29 150 57Q169 76 148 91Q109 111 58 103Q22 97 19 76Z" fill="none" stroke="#3888e8" stroke-width="2.5" stroke-dasharray="6 3"/>`
           + fig.box(78,65,46,42,18) + fig.arrow(131,99,105,105,'#2872b7') + '<circle cx="24" cy="71" r="6" fill="#3888e8"/><circle cx="156" cy="73" r="6" fill="#3888e8"/>'],
-        ['Menggeser pandangan', `<path d="M16 32H114V98H16ZM64 32H162V98H64Z" fill="none" stroke="#8057e8" stroke-width="2.5" stroke-dasharray="6 3"/>`
+        ['Pan', `<path d="M16 32H114V98H16ZM64 32H162V98H64Z" fill="none" stroke="#8057e8" stroke-width="2.5" stroke-dasharray="6 3"/>`
           + fig.box(86,65,36,32,14) + fig.arrow(52,111,126,111,'#2872b7')],
-      ], 'Pada gambar pertama, sudut pandang bergerak mengitari kubus. Pada gambar kedua, bingkai bergeser menyamping, tetapi kubus masih berada di tempatnya.', 0],
-      ['Pilih objek atau bagian permukaan', `Di **Object Mode**, kubus terpilih bergerak utuh ketika kamu menekan G. Untuk mengubah satu pojok, pilih kubus lalu tekan Tab dengan kursor di Viewport. Blender masuk **Edit Mode**, tempat kamu bisa memilih titik, rusuk, atau bidang pada jaring permukaan.
+      ], 'Orbit mengubah sudut pandangmu. Pan menggeser tampilan tanpa mengubah sudut pandang. Posisi kubus tetap sama.', 0],
+      ['Pilih objek atau bagian permukaan', `Di **Object Mode**, seluruh kubus bergerak saat kamu menekan G. Untuk mengubah satu pojok saja, pilih kubus, arahkan kursor ke Viewport, lalu tekan Tab. Di **Edit Mode**, kamu bisa memilih bagian mesh yang ingin diubah.
 
-Di kiri atas Viewport, ada tiga tombol pemilihan: titik untuk vertex, garis untuk edge, dan kotak untuk face. Klik tombol titik, pilih satu pojok, lalu tekan G dan gerakkan tetikus. Pojok lain tetap di tempat, meski sisi yang terhubung ikut tertarik. Tekan Esc agar kubus kembali utuh.
+Di kiri atas Viewport ada tiga ikon: titik untuk Vertex Select, garis untuk Edge Select, dan kotak untuk Face Select. Klik ikon titik, pilih satu pojok, lalu tekan G dan gerakkan mouse. Pojok lain tetap di tempat, tetapi bidang yang terhubung ikut tertarik. Tekan Esc untuk membatalkan perubahan.
 
 **Sculpt Mode** memakai kuas digital untuk membentuk permukaan seperti tanah liat. Untuk baki yang ukurannya perlu terkendali, pilih Edit Mode.`, () => [
         ['Objek dipilih utuh', fig.box(80,68,70,60,24)
@@ -799,26 +799,26 @@ Di kiri atas Viewport, ada tiga tombol pemilihan: titik untuk vertex, garis untu
           + [[45,38],[69,22],[115,38],[45,98],[115,98],[139,82]].map(([x,y])=>fig.dot(x,y,3,'#394363')).join('')
           + fig.dot(143,13,5,'#e47733')],
       ], 'Garis jingga pertama menandai kubus utuh. Pada gambar kedua, titik jingga menandai satu pojok yang ditarik dari posisi awal.', 1],
-      ['Pipihkan kubus dan bentuk bibir', `Untuk membuat baki, mulai lagi dengan kubus bawaan yang belum diubah. Membentuk benda sedikit demi sedikit dari kubus disebut **box modeling**. Klik kubus, tekan Tab untuk masuk **Edit Mode**, lalu tekan A untuk memilih semua bagiannya.
+      ['Buat alas dan tepi baki', `Untuk membuat baki, mulai lagi dengan kubus bawaan yang belum diubah. Membentuk benda sedikit demi sedikit dari kubus disebut **box modeling**. Klik kubus, tekan Tab untuk masuk **Edit Mode**, lalu tekan A untuk memilih semua bagiannya.
 
-Tekan S, Z, 0.15, Enter. Kubus menjadi balok pipih dengan tinggi 15 persen dari semula, sedangkan ukuran alas tidak berubah. Pilih mode face, lalu tekan 7 di papan angka untuk melihat dari atas. Klik kiri tepat di tengah bidang atas agar hanya bidang itu yang terpilih.
+Tekan S, Z, 0.15, lalu Enter. Tinggi kubus tinggal 15 persen dari semula, sedangkan ukuran alasnya tetap. Pilih Face Select, lalu tekan **Numpad** 7 untuk melihat dari atas. Klik kiri tepat di tengah bidang atas agar hanya bidang itu yang terpilih.
 
-Tekan I, ketik 0.16, lalu Enter. **Inset** membuat bidang tengah lebih kecil dan menyisakan bingkai rata. Bingkai itu akan menjadi bibir baki.`, () => [
+Tekan I, ketik 0.16, lalu Enter. **Inset** membuat bidang yang lebih kecil di tengah. Bingkai yang tersisa di sekelilingnya akan menjadi tepi baki.`, () => [
         ['Kubus awal', fig.box(76,70,65,62,27)],
         ['Balok pipih', dasarTray('slab')],
-        ['Bibir mengelilingi tengah', dasarTray('inset')],
-      ], 'Kubus dipipihkan menjadi alas. Inset membagi bagian atas menjadi bingkai untuk bibir baki dan satu bidang tengah.', 2],
-      ['Turunkan bagian tengah baki', `Bibir baki sudah terbentuk, tetapi bagian atasnya masih rata. Di **Edit Mode**, pastikan hanya bidang tengah hasil **Inset** yang terpilih. Kalau bingkai terlihat ikut terpilih, klik sekali pada bidang tengah sebelum melanjutkan.
+        ['Tepi baki', dasarTray('inset')],
+      ], 'Kubus yang dipipihkan menjadi alas baki. Inset memisahkan bagian tengah dari tepinya.', 2],
+      ['Turunkan bagian tengah baki', `Tepi baki sudah terbentuk, tetapi bagian atasnya masih rata. Di **Edit Mode**, pastikan hanya bidang tengah hasil **Inset** yang terpilih. Kalau bingkai terlihat ikut terpilih, klik sekali pada bidang tengah sebelum melanjutkan.
 
 Tekan E, ketik -0.18, lalu Enter. **Extrude** menarik bagian yang dipilih sambil menambah bidang yang menyambungkannya. Angka negatif menarik bidang tengah berlawanan dengan arah hadap permukaan atas, yaitu ke bawah. Bidang baru di sekelilingnya menjadi dinding cekungan.
 
 Putar pandangan untuk memeriksa hasilnya. Dasar baki seharusnya masih punya ketebalan. Kalau bidang tengah muncul di bawah balok, batalkan dengan Ctrl+Z dan kurangi kedalamannya.`, () => [
-        ['Bibir masih rata', dasarTray('inset')],
+        ['Tepi masih rata', dasarTray('inset')],
         ['Tengah jadi cekungan', dasarTray('well') + fig.arrow(95,29,95,62,'#d65b39')],
       ], 'Bingkai tidak bergerak. Bidang di dalam bingkai turun dan tersambung oleh dinding dalam, sementara dasar tidak ditembus.', 2],
       ['Tumpulkan tepi tanpa mengunci pilihan', `Tepi baki yang setajam garis jarang tampak seperti benda sungguhan. **Bevel** memangkas tepi dengan menambah bidang sempit yang menangkap cahaya. Di Edit Mode, Ctrl+B pada rusuk terpilih langsung mengubah jaring permukaan. Kalau kamu masih ingin mencoba beberapa lebar, jangan ubah rusuknya dulu.
 
-Tekan Tab untuk kembali ke **Object Mode**. Pilih panel bergambar kunci pas, buka Add Modifier, lalu cari Bevel. **Modifier** mengubah hasil yang terlihat tanpa langsung menyunting bentuk dasar. Coba Amount 0.03 dan Segments 3 untuk tepi kecil dengan beberapa bidang peralihan.
+Tekan Tab untuk kembali ke **Object Mode**. Klik ikon kunci pas, buka Add Modifier, lalu cari Bevel. **Modifier** mengubah tampilan model tanpa langsung mengubah mesh aslinya. Coba atur Amount ke 0.03 dan Segments ke 3 untuk sedikit membulatkan tepi baki.
 
 Biarkan pengaturannya selama masih ingin bereksperimen. **Apply** menulis hasil ke bentuk dasar dan menghapus pengaturan modifier tersebut.`, () => [
         ['Tepi bersudut tajam', `<path d="M29 105V25H151V105Z" fill="#d6c4fa" stroke="#5635a5" stroke-width="3" stroke-linejoin="miter"/><path d="M29 25H151" stroke="#b49ae8" stroke-width="3"/>`],
@@ -838,7 +838,7 @@ Kapan kamu perlu **Apply**? Kalau jumlah bilah dan jaraknya masih ingin diubah, 
       ], 'Mirror membuat pegangan di sisi seberang. Array mengulang bilah, sedangkan Solidify memberi jarak antara permukaan luar dan dalam.', 2],
       ['Tambah detail di tempat yang perlu', `Bentuk utama baki sudah terbaca tanpa banyak garis. Menyusun bentuk kasar dari kubus, silinder, atau bentuk dasar lain disebut **blockout**. Mulai dari bentuk sederhana untuk mengecek ukuran dan susunannya sebelum memberi detail. Dari kubus, kamu juga bisa membangun karakter dengan menarik bagian baru lewat **Extrude**.
 
-Kalau satu area butuh lebih banyak ruang untuk disunting, arahkan kursor ke rusuk pada deretan bidang segi empat dan tekan Ctrl+R. **Loop Cut** menampilkan pratinjau baris rusuk baru. Klik untuk mengesahkan potongan, lalu klik kanan untuk menaruhnya tepat di tengah.
+Kalau kamu perlu menambah detail di satu bagian mesh, arahkan kursor ke salah satu edge pada deretan quad, lalu tekan Ctrl+R. **Loop Cut** menampilkan garis sebagai preview letak potongan baru. Klik kiri untuk membuat potongan, lalu klik kanan untuk menempatkannya tepat di tengah.
 
 Kalau butuh permukaan lebih halus, **Subdivision Surface** membagi dan meratakan bidang, berbeda dari Loop Cut yang menyisipkan satu baris. Untuk pahatan dengan terlalu banyak bidang, **retopology** membangun ulang jaringnya dengan alur lebih rapi dan jumlah bidang seperlunya.`, () => [
         ['Bidang masih lebar', `<path d="M25 79L62 45H156L119 79V100H25Z" fill="#8057e8" stroke="#5635a5" stroke-width="3"/><path d="M25 79L62 45H156L119 79Z" fill="#c5aaf7" stroke="#5635a5" stroke-width="3"/><path d="M119 79V100L156 67V45" fill="#6648b7" stroke="#5635a5" stroke-width="3"/>`],
@@ -848,9 +848,9 @@ Kalau butuh permukaan lebih halus, **Subdivision Surface** membagi dan meratakan
     terms: [
       ['Transformasi', 'Perubahan posisi (G), rotasi (R), atau ukuran (S). Di Object Mode perubahan berlaku pada objek utuh.'],
       ['Object Mode', 'Mode untuk memilih dan mengatur objek sebagai satu kesatuan.'],
-      ['Edit Mode', 'Mode untuk menyunting bentuk mesh dengan memilih vertex, edge, atau face.'],
+      ['Edit Mode', 'Mode untuk mengedit mesh dengan memilih vertex, edge, atau face.'],
       ['Sculpt Mode', 'Mode untuk membentuk permukaan dengan kuas digital, misalnya untuk bentuk organik.'],
-      ['Box modeling', 'Membangun bentuk dari kubus dengan menyuntingnya secara bertahap.'],
+      ['Box modeling', 'Teknik membuat model dengan mengubah bentuk kubus sedikit demi sedikit.'],
       ['Extrude', 'Perintah E di Edit Mode untuk menarik bagian terpilih sambil membentuk geometri yang tetap tersambung.'],
       ['Inset', 'Perintah I untuk membuat face yang lebih kecil di dalam face terpilih, menyisakan bingkai di sekitarnya.'],
       ['Bevel', 'Memangkas ujung tajam dengan bidang tambahan; gunakan Ctrl+B pada rusuk atau modifier untuk pengaturan yang bisa direvisi.'],
@@ -860,12 +860,16 @@ Kalau butuh permukaan lebih halus, **Subdivision Surface** membagi dan meratakan
       ['Array', 'Modifier untuk menampilkan bentuk berulang, misalnya beberapa bilah pagar dalam satu baris.'],
       ['Solidify', 'Modifier untuk memberi ketebalan pada permukaan tipis, misalnya lembaran atau dinding cangkir.'],
       ['Apply', 'Memasukkan hasil modifier ke mesh dasar dan menghapus modifier itu dari daftar, sehingga setelannya tidak bisa direvisi lewat modifier tersebut.'],
-      ['Viewport', 'Area kerja untuk melihat, memilih, dan menyunting objek di ruang 3D.'],
-      ['Pan', 'Menggeser sudut pandang tanpa memindahkan objek.'],
+      ['Viewport', 'Area kerja untuk melihat, memilih, dan mengedit objek 3D.'],
+      ['Numpad', 'Kelompok tombol angka di sisi kanan keyboard. Di Blender, Numpad 7 membuka tampilan atas. Tombol 7 di atas huruf punya fungsi berbeda.'],
+      ['Orbit', 'Melihat objek dari sudut lain tanpa memutar objeknya. Di Blender, tahan tombol tengah mouse sambil menggerakkan mouse.'],
+      ['Middle mouse button', 'Tombol tengah mouse, sering disingkat MMB di tutorial Blender. Pada kebanyakan mouse, tekan roda scroll seperti menekan tombol.'],
+      ['Scroll', 'Memutar roda mouse tanpa menekannya. Di Viewport Blender, scroll ke atas untuk mendekat dan ke bawah untuk menjauh.'],
+      ['Pan', 'Menggeser tampilan ke samping, atas, atau bawah tanpa memutar atau memindahkan objek.'],
       ['Zoom', 'Memperbesar atau memperkecil tampilan area kerja tanpa mengubah ukuran objek.'],
       ['Perspektif', 'Tampilan ruang yang membuat benda lebih jauh tampak lebih kecil.'],
       ['Ortografis', 'Tampilan yang tidak memperkecil benda hanya karena jaraknya lebih jauh.'],
-      ['Retopology', 'Membangun ulang jaring permukaan, biasanya untuk merapikan arah rusuk dan mengurangi jumlah poligon.'],
+      ['Retopology', 'Menyusun ulang mesh, biasanya untuk merapikan alur edge dan mengurangi jumlah poligon.'],
       ['Blockout', 'Bentuk kasar yang dibuat dari bentuk-bentuk dasar untuk memeriksa ukuran dan susunan sebelum memberi detail.'],
       ['Subdivision Surface', 'Modifier yang membagi bidang menjadi bagian lebih kecil dan memperhalus bentuk permukaannya.'],
     ],
@@ -874,24 +878,24 @@ Kalau butuh permukaan lebih halus, **Subdivision Surface** membagi dan meratakan
       ['Kamu ingin memindahkan satu pojok kubus tanpa menggeser kubus sebagai objek. Pakai mode apa?', 'Edit Mode dengan pilihan vertex', 'Object Mode dengan pilihan kubus', 'Edit Mode dengan semua titik terpilih', 'Sculpt Mode dengan kuas untuk permukaan', 'Di Edit Mode, pilih hanya vertex yang dituju agar perintah geser bekerja pada pojok itu.'],
       ['Di sisi atas kubus, kamu perlu bingkai rata yang mengelilingi bidang lebih kecil. Perintah apa yang langsung membuatnya?', 'Inset', 'Extrude', 'Loop Cut', 'Bevel pada rusuk luar', 'Inset membuat bidang yang lebih kecil di dalam face terpilih dan menyisakan bingkai di sekelilingnya.'],
       ['Tepi baki terlalu tajam, tetapi kamu masih ingin menguji beberapa lebar. Pilihan mana yang menjaga mesh dasar tetap sama?', 'Tambahkan modifier Bevel tanpa Apply.', 'Pakai Ctrl+B di Edit Mode untuk tiap percobaan.', 'Tambahkan modifier Bevel lalu langsung Apply.', 'Ubah skala objek sampai tepi terlihat lebih tumpul.', 'Modifier yang belum di-Apply tetap punya pengaturan lebar yang bisa kamu ubah tanpa menulis hasilnya ke mesh dasar.'],
-      ['Kamu sudah membuat setengah model dengan bentuk yang harus sama persis di sisi seberang. Modifier apa yang membantu?', 'Mirror', 'Array', 'Bevel', 'Solidify', 'Mirror memantulkan geometri. Saat satu sisi disunting, hasil pantulannya ikut berubah.'],
+      ['Kamu sudah membuat setengah model dengan bentuk yang harus sama persis di sisi seberang. Modifier apa yang membantu?', 'Mirror', 'Array', 'Bevel', 'Solidify', 'Mirror mencerminkan bentuk model. Saat kamu mengedit satu sisi, sisi lainnya ikut berubah.'],
     ],
     exam: [
       ['Kubus belum diputar. Kamu ingin menggandakan tingginya tanpa mengubah lebar atau kedalaman. Urutan apa yang tepat?', 'S, Z, 2, Enter', 'S, 2, Enter', 'G, Z, 2, Enter', 'R, Z, 2, Enter', 'S mengubah ukuran, Z membatasi perubahan ke tinggi, dan 2 mengalikan ukuran awal dengan dua.'],
-      ['Kubus untuk baki sudah pipih dan bibirnya sudah dibentuk dengan Inset. Bagaimana membuat cekungan dengan dinding samping baru?', 'Extrude bidang tengah sedikit ke dalam.', 'Geser seluruh kubus turun di Object Mode.', 'Perkecil bidang tengah lagi dengan Inset saja.', 'Tambahkan Bevel hanya ke rusuk luar.', 'Extrude ke dalam menurunkan bidang tengah sambil membentuk sisi penghubung ke bibir baki.'],
-      ['Setelah memakai Array pada satu bilah pagar, kamu ingin mengubah jumlah bilah dan jaraknya beberapa kali. Kapan sebaiknya memakai Apply?', 'Tunda Apply selama jumlah dan jarak masih perlu disunting lewat modifier.', 'Apply segera supaya jumlah dan jarak lebih mudah diatur lewat modifier.', 'Apply sebelum setiap revisi agar mesh dasar tidak berubah.', 'Apply saat ingin menyembunyikan barisan untuk melihat satu bilah.', 'Array bisa terus disetel selama masih ada di daftar. Apply memasukkan hasilnya ke mesh dasar dan menghapus pengaturan modifier tersebut.'],
+      ['Kubus untuk baki sudah pipih dan tepinya sudah dibentuk dengan Inset. Bagaimana membuat cekungan dengan dinding samping baru?', 'Extrude bidang tengah sedikit ke dalam.', 'Geser seluruh kubus turun di Object Mode.', 'Perkecil bidang tengah lagi dengan Inset saja.', 'Tambahkan Bevel hanya ke rusuk luar.', 'Extrude ke dalam menurunkan bidang tengah sambil membentuk sisi penghubung ke tepi baki.'],
+      ['Setelah memakai Array pada satu bilah pagar, kamu ingin mengubah jumlah bilah dan jaraknya beberapa kali. Kapan sebaiknya memakai Apply?', 'Tunda Apply selama jumlah dan jarak masih perlu diatur lewat modifier.', 'Apply segera supaya jumlah dan jarak lebih mudah diatur lewat modifier.', 'Apply sebelum setiap revisi agar mesh dasar tidak berubah.', 'Apply saat ingin menyembunyikan barisan untuk melihat satu bilah.', 'Array bisa terus disetel selama masih ada di daftar. Apply memasukkan hasilnya ke mesh dasar dan menghapus pengaturan modifier tersebut.'],
     ],
   },
   {
     title: 'SketchUp & ruang VR',
     source: 'SketchUp for Site Design, Bab 2–3 dan 6; Taking SketchUp Pro to the Next Level, Bab 1–2; Sharing Session IF, hlm. 2–12.',
     lessons: [
-      ['Denah datar jadi dinding', `Di SketchUp, buka model kosong. Tahan roda tetikus dan seret untuk **Orbit**, yaitu melihat model dari sudut lain. Tahan juga Shift untuk menggeser pandangan, dan gulir roda untuk mendekat atau menjauh.
+      ['Denah datar jadi dinding', `Buka model kosong di SketchUp. Untuk **Orbit**, tekan dan tahan tombol tengah mouse sambil menggerakkan mouse. Sudut pandangmu akan berubah. Tahan juga Shift untuk menggeser tampilan. Untuk zoom, cukup scroll ke atas atau ke bawah.
 
 Pilih Rectangle, lalu klik dua pojok yang berseberangan di lantai. Garis yang menutup membentuk **face**, yaitu bidang datar. Dengan **Offset**, pilih bidang itu, arahkan kursor ke dalam, lalu beri jarak kecil. Muncul batas kedua yang menyisakan bidang tengah dan bingkai di tepinya.
 
 Pilih **Push/Pull**, klik bingkai, arahkan kursor ke atas, lalu ketik 3m dan tekan Enter. Bingkai menjadi dinding setinggi tiga meter, sedangkan lantai tetap datar. Orbit ke samping untuk memeriksa bagian mana yang terangkat.`, null,
-        'Geser pengatur Tinggi dinding dari rendah ke tinggi, lalu putar model. Bandingkan bidang yang naik dengan alas yang tetap di tempat.', 0],
+        'Geser slider Tinggi dinding ke kanan, lalu putar model. Perhatikan dinding yang naik sementara lantainya tetap di tempat.', 0],
       ['Garis harus menutup agar muncul bidang', `SketchUp terutama bekerja sebagai **surface modeler**: kamu membangun kulit benda lewat rusuk dan bidang. Bentuk yang terlihat padat, seperti dinding, tetap disusun dari kulit yang membatasinya. **Wireframe** hanya menunjukkan rangka rusuk. **Solid model** mewakili volume benda yang dibatasi permukaannya sehingga kamu bisa membedakan bagian dalam dan luarnya.
 
 Gambar denah ruang dengan Line. Klik titik awal, sambungkan garis-garisnya, lalu akhiri tepat di awal pada bidang yang sama. Jika rangkaian tertutup, **face** muncul. Jika satu sudut masih bercelah, belum ada bidang yang bisa ditarik dengan **Push/Pull**.
@@ -915,7 +919,7 @@ Beralih ke **Orbit** untuk memeriksanya dari samping. Kalau garis miring, hapus 
 
 Pisahkan bangku sebelum menaruhnya di dekat dinding. Pilih alat Select lalu klik tiga kali pada bagian bangku yang belum menyentuh dinding untuk memilih geometri yang saling terhubung. Klik kanan dan pilih Make Group. **Group** menyimpan bidang dan rusuk dalam satu wadah, terpisah dari dinding di luar wadah.
 
-Pilih bangku dengan klik sekali lalu geser menggunakan Move. Dinding tetap di tempat. Klik ganda jika kamu ingin membuka wadah dan mengubah bentuk bangkunya, bukan memindahkan bangku utuh.`, () => [
+Klik bangku sekali, lalu geser dengan Move. Dinding tetap di tempat. Kalau kamu ingin mengubah bentuk bangkunya, klik dua kali untuk membuka Group.`, () => [
         ['Rusuk menarik dinding', `<path d="M37 34H147V99H112L99 111H60L66 99H37Z" fill="#e8d8fa" stroke="#5635a5" stroke-width="3"/><path d="M37 69H147M66 99L85 76M112 99L132 76" stroke="#e36645" stroke-width="3"/>
           <path d="M61 92L108 92L132 76H85Z" fill="#ffba80" stroke="#ad4b32" stroke-width="2"/><path d="M61 92V113M108 92V113M132 76V96" stroke="#ad4b32" stroke-width="4"/>`],
         ['Bangku terpisah', `<path d="M37 34H147V99H37Z" fill="#e8d8fa" stroke="#5635a5" stroke-width="3"/><path d="M79 91H126L150 75H103Z" fill="#ffba80" stroke="#ad4b32" stroke-width="2"/><path d="M79 91V111M126 91V111M150 75V95" stroke="#ad4b32" stroke-width="4"/><rect x="74" y="71" width="81" height="45" rx="4" fill="none" stroke="#267bc5" stroke-width="2" stroke-dasharray="5 3"/>`
@@ -923,9 +927,9 @@ Pilih bangku dengan klik sekali lalu geser menggunakan Move. Dinding tetap di te
       ], 'Garis dinding ikut tertarik ketika rusuk bangku dan dinding menyatu. Setelah bangku dipisah dalam Group, garis dinding tidak berubah.', 1],
       ['Tiga jendela yang berbagi bentuk', `Tiga jendela di ruang pamer perlu bingkai yang sama. Kalau setiap jendela dibuat sebagai **Group** terpisah, perubahan satu bingkai tidak ikut ke salinannya. Jadikan satu jendela **Component**, yaitu bentuk tersimpan yang bisa dipakai berkali-kali, lalu salin untuk membuat jendela lain.
 
-Tiap salinan disebut **instans**. Letaknya bisa berbeda, tetapi bentuk di dalamnya merujuk ke rancangan yang sama. Klik ganda salah satu jendela dan tambah palang pada bingkainya. Palang yang sama muncul di semua instans.
+Setiap salinan disebut **instance**. Letaknya bisa berbeda, tetapi semua salinan memakai desain yang sama. Klik dua kali pada salah satu jendela, lalu tambahkan palang pada bingkainya. Palang yang sama akan muncul di semua jendela.
 
-Kalau hanya jendela dekat pintu yang perlu palang, klik kanan jendela itu dan pilih **Make Unique** sebelum menyunting. Perintah ini membuat rancangan terpisah. Menggeser jendela atau mengganti labelnya saja tidak memutus hubungan tadi.`, () => [
+Kalau hanya jendela dekat pintu yang perlu palang, klik kanan jendela itu, lalu pilih **Make Unique** sebelum mengeditnya. Sekarang desainnya terpisah dari jendela lain. Menggeser jendela atau mengganti tag saja tidak memutus hubungan tadi.`, () => [
         ['Semua ikut berubah', `<path d="M40 41V30H140V41M90 30V41" fill="none" stroke="#8057e8" stroke-width="3"/>`
           + dasarWindow(22,47,true) + dasarWindow(73,47,true) + dasarWindow(124,47,true)],
         ['Satu jendela dibedakan', `<path d="M40 41V30H90V41" fill="none" stroke="#8057e8" stroke-width="3"/>
@@ -964,10 +968,10 @@ Ekspor sebagai **FBX** (Filmbox), format untuk membawa model ke aplikasi tujuan.
       ['Push/Pull', 'Mendorong atau menarik face tegak lurus terhadap bidangnya untuk membuat bentuk 3D.'],
       ['Orbit', 'Memutar sudut pandang mengelilingi model tanpa memindahkan model itu sendiri.'],
       ['Sticky geometry', 'Perilaku rusuk dan face yang terhubung: perubahan pada satu bagian bisa menarik bagian lain yang tersambung.'],
-      ['Group', 'Wadah yang memisahkan sekumpulan rusuk dan face dari geometri lain; salinan group bisa disunting sendiri.'],
-      ['Component', 'Wadah yang bisa dipakai berulang; suntingan pada bentuk di dalamnya berlaku untuk semua instans dari definisi yang sama.'],
-      ['Instans', 'Satu kemunculan komponen dalam model. Letak setiap instans bisa berbeda walau bentuknya memakai definisi bersama.'],
-      ['Make Unique', 'Membuat definisi komponen terpisah untuk instans terpilih agar suntingan berikutnya tidak mengubah instans lain.'],
+      ['Group', 'Kumpulan edge dan face yang dipisahkan dari bagian model lainnya. Kamu bisa mengedit satu salinan Group tanpa mengubah yang lain.'],
+      ['Component', 'Objek yang bisa dipakai berulang kali. Saat kamu mengedit bentuknya, semua salinan yang masih terhubung ikut berubah.'],
+      ['Instance', 'Satu salinan Component di dalam model. Misalnya, tiga jendela yang memakai desain yang sama merupakan tiga instance.'],
+      ['Make Unique', 'Memisahkan desain satu instance agar kamu bisa mengubahnya tanpa memengaruhi salinan lain.'],
       ['Tag', 'Label untuk mengatur objek mana yang tampak. Terapkan pada group dan component, bukan pada rusuk atau face lepas.'],
       ['VR', 'Virtual reality, lingkungan digital yang terasa seperti ruang yang bisa diamati dan dijelajahi oleh pengguna.'],
       ['UV map', 'Peta yang menunjukkan bagian gambar tekstur mana yang menempel pada tiap bagian permukaan model.'],
@@ -988,12 +992,12 @@ Ekspor sebagai **FBX** (Filmbox), format untuk membawa model ke aplikasi tujuan.
     quiz: [
       ['Garis denah masih terbuka dan belum ada bidang yang bisa ditarik. Apa yang perlu dilakukan sebelum Push/Pull?', 'Tutup celah agar terbentuk face datar.', 'Gunakan Orbit sampai garis terakhir tampak bertemu.', 'Beri tag pada setiap garis denah.', 'Pilih nilai tinggi sebelum menggambar garis penutup.', 'Push/Pull bekerja pada face. Rangkaian rusuk sebidang perlu menutup agar SketchUp dapat membuatnya.'],
       ['Kamu ingin menambah tinggi dinding tanpa menaikkan lantai. Setelah memakai Offset, bidang mana yang ditarik?', 'Bidang tepi di antara dua batas denah', 'Bidang tengah yang menjadi lantai', 'Semua bidang pada denah', 'Hanya rusuk terluar', 'Bidang tepi membentuk dinding saat ditarik. Bidang tengah dibiarkan di posisi awal sebagai lantai.'],
-      ['Semua jendela sejenis perlu ikut berubah saat kamu menyunting bingkai salah satunya. Bagaimana menyiapkannya?', 'Buat satu Component lalu salin instansnya.', 'Buat Group terpisah untuk setiap jendela.', 'Pasang tag yang sama pada face setiap jendela.', 'Gabungkan rusuk jendela dengan rusuk dinding.', 'Instans dari Component yang sama berbagi bentuk. Tag mengatur tampilan dan tidak menautkan bentuk antarobjek.'],
+      ['Semua jendela sejenis perlu ikut berubah saat kamu mengedit bingkai salah satunya. Bagaimana menyiapkannya?', 'Buat satu Component, lalu salin ke posisi lain.', 'Buat Group terpisah untuk setiap jendela.', 'Pasang tag yang sama pada face setiap jendela.', 'Gabungkan rusuk jendela dengan rusuk dinding.', 'Semua instance dari Component yang sama berbagi desain. Tag hanya mengatur tampilan, bukan hubungan antarobjek.'],
       ['Model VR perlu menunjukkan detail ukiran halus tanpa memodelkan tiap goresan. Langkah mana yang membantu?', 'Simpan detail permukaan ke tekstur dengan baking.', 'Ekspor model lebih dulu dan hapus semua teksturnya.', 'Gunakan Orbit untuk mengubah detail permukaan.', 'Terapkan Push/Pull pada semua goresan.', 'Baking dapat menyimpan detail visual ke gambar tekstur sehingga mesh tidak perlu membentuk setiap goresan.'],
       ['Format mana yang menjadi perantara dari SketchUp ke Blender pada alur sesi VR?', 'OBJ', 'FBX', 'SKP', 'Gambar tekstur hasil baking', 'Dalam contoh sesi, model keluar dari SketchUp sebagai OBJ untuk masuk ke Blender. FBX dipakai setelah tahap di Blender.'],
     ],
     exam: [
-      ['Tiga jendela sudah menjadi instans komponen yang sama. Hanya jendela dekat pintu yang perlu bingkai berbeda. Apa langkahnya?', 'Pilih jendela itu dan gunakan Make Unique sebelum menyunting bentuknya.', 'Klik ganda jendela itu dan ubah bingkainya langsung.', 'Ganti tag jendela itu sebelum menyunting bentuknya.', 'Geser jendela itu sedikit, lalu sunting bingkainya.', 'Make Unique memisahkan definisinya. Letak atau tag yang berbeda saja tidak memutus hubungan bentuk dengan instans lain.'],
+      ['Tiga jendela merupakan instance dari Component yang sama. Hanya jendela dekat pintu yang perlu bingkai berbeda. Apa langkahnya?', 'Pilih jendela itu dan gunakan Make Unique sebelum mengedit bentuknya.', 'Klik dua kali pada jendela itu dan langsung ubah bingkainya.', 'Ganti tag jendela itu sebelum mengedit bentuknya.', 'Geser jendela itu sedikit, lalu ubah bingkainya.', 'Make Unique memisahkan desain jendela yang dipilih. Mengubah posisi atau tag saja tidak memutus hubungan dengan instance lain.'],
       ['Bangku akan sering dipindah di sepanjang dinding. Tidak ada bangku lain yang perlu ikut berubah. Bagaimana menyiapkannya?', 'Satukan geometri bangku dalam Group tersendiri.', 'Beri tag Bangku pada semua rusuk dan sisi lepasnya.', 'Satukan dinding dan bangku dalam satu Group.', 'Gambar bangku langsung pada geometri dinding tanpa pemisah.', 'Group mengisolasi geometri bangku sehingga bangku bisa dipindah sebagai satu objek tanpa menarik dinding.'],
       ['Saat uji VR, pintu tidak bisa digerakkan sendiri dan gerakan kepala terasa tersendat. Perbaikan mana yang menjawab dua masalah itu?', 'Pisahkan pintu sebagai aset interaktif, sederhanakan detail yang tidak perlu, lalu uji lagi di headset.', 'Gabungkan pintu dengan dinding, tambahkan detail, lalu periksa dari tampak atas.', 'Beri dinding tag baru dan simpan ulang file tanpa menguji headset.', 'Ubah sudut Orbit, lalu ekspor ulang tanpa mengubah model.', 'Pintu terpisah bisa diatur geraknya sendiri. Model yang lebih ringan membantu menjaga FPS, dan uji headset memastikan hasilnya.'],
     ],
@@ -1190,11 +1194,11 @@ Coba buat lilin dan plastik dengan warna dasar yang sama. Tambahkan SSS pada lil
 
 Dalam tampilan **ortografis**, jarak tidak mengubah ukuran kotak di gambar. Garis sejajar tetap sejajar. Pilih cara ini untuk membandingkan ukuran dua rak dalam gambar kerja. Untuk memperlihatkan kedalaman lorong, pilih perspektif.
 
-Kalau rak kanan terpotong di kamera ortografis, naikkan **Orthographic Scale**, pengaturan seberapa luas area yang masuk bingkai. Kedua rak akan terlihat lebih kecil sehingga muat, tanpa mengubah perbandingan ukurannya.`, null,
+Kalau rak kanan terpotong di kamera ortografis, naikkan **Orthographic Scale**. Pengaturan ini menentukan luas area yang terlihat di kamera. Kedua rak akan tampak lebih kecil sehingga muat dalam satu frame tanpa mengubah perbandingan ukurannya.`, null,
         'Ganti mode Perspektif ke Ortografis tanpa memutar model. Amati kubus yang jauh: kapan ukurannya terlihat sama dengan kubus dekat?', 0],
-      ['Sudut lebar atau bidikan rapat?', `Kamu ingin memotret cangkir di atas meja tanpa menggeser kamera. Pada kamera perspektif, atur **focal length**, atau panjang fokus lensa dalam milimeter. Nilai ini memengaruhi **field of view|Field of view (FOV)**, yaitu lebar sudut yang terlihat oleh kamera.
+      ['Apa bedanya lensa 35 mm dan 70 mm?', `Kamu ingin memotret cangkir di atas meja tanpa menggeser kamera. Pada kamera perspektif, atur **focal length**, yaitu panjang fokus lensa dalam milimeter. Nilai ini memengaruhi **field of view|Field of view (FOV)**, yaitu seberapa lebar sudut pandang kamera.
 
-Coba ganti 35 mm ke 70 mm tanpa mengubah ukuran sensor, bagian kamera yang menangkap gambar. Pada 70 mm, sudut pandang lebih sempit. Cangkir tampak lebih besar dan sebagian meja keluar dari bingkai. Mengubah panjang fokus untuk memperbesar tampilan disebut **zoom**.
+Coba ganti 35 mm ke 70 mm tanpa mengubah ukuran sensor, bagian kamera yang menangkap gambar. Pada 70 mm, sudut pandang lebih sempit. Cangkir tampak lebih besar dan sebagian meja keluar dari frame. Mengubah focal length untuk memperbesar tampilan disebut **zoom**.
 
 Kalau kamu mendekatkan kamera ke cangkir, gerakannya disebut **dolly**. Cangkir juga membesar, tetapi perbandingan ukuran cangkir dengan benda jauh di belakangnya ikut berubah karena posisi kamera berubah.`, () => {
         const frame = fig.rect(15, 21, 150, 88, '#efebfa', 2);
@@ -1206,7 +1210,7 @@ Kalau kamu mendekatkan kamera ke cangkir, gerakannya disebut **dolly**. Cangkir 
           ['70 mm', frame + fig.line(17, 99, 163, 99, '#9b91b8', 2) +
             fig.rect(17, 22, 13, 62, '#bde0ff', 1) + fig.group(-90, -65, cup, 2)],
         ];
-      }, 'Kamera tidak pindah. Pada 70 mm cangkir membesar, jendela terpotong di kiri, dan benda di sisi kanan keluar dari bingkai.', 1],
+      }, 'Posisi kamera tetap. Pada 70 mm, cangkir tampak lebih besar, jendela di kiri terpotong, dan benda di kanan keluar dari frame.', 1],
       ['Kabur berbeda dengan terpotong', `Taruh dua cangkir pada jarak berbeda. Atur **jarak fokus** ke cangkir depan supaya bagian itu paling tajam. Lebar rentang jarak yang masih terlihat cukup tajam disebut **depth of field|Depth of field (DoF)**, atau DoF.
 
 Kalau cangkir belakang masih terlalu tajam, turunkan angka f untuk memperbesar bukaan, yaitu lubang tempat cahaya masuk ke kamera. Jarak fokus tetap di cangkir depan. Dengan pengaturan lain yang sama, rentang tajam menyempit dan cangkir belakang lebih kabur.
@@ -1228,9 +1232,9 @@ Kalau kamera kamu majukan lalu ujung cangkir seperti teriris, periksa **clipping
       }, 'Rentang tajam sempit membuat tepi cangkir belakang kabur. Pada clipping dekat, tepi yang tersisa masih tajam, tetapi bagian di depan batas tidak digambar.', 1],
       ['Putar kamera atau pindahkan?', `Bayangkan kamu merekam teman yang naik sepeda. Kalau kakimu tetap di tempat dan kamera menoleh ke kiri atau kanan, itu **pan**. Menengadah atau menunduk disebut **tilt**. Kamu bisa mengikuti teman dengan pan tanpa mengubah posisi kamera.
 
-Kalau kamu berjalan menyamping sejajar dengan sepeda, itu **track**. Letak benda dekat dan benda jauh dalam bingkai bisa bergeser dengan laju berbeda. Coba rekam sambil menoleh dari satu titik, lalu ulangi sambil berjalan menyamping. Bandingkan posisi tiang dekat terhadap rumah jauh.
+Kalau kamu berjalan menyamping sejajar dengan sepeda, itu **track**. Di layar, objek yang dekat dan yang jauh bisa bergeser dengan kecepatan berbeda. Coba rekam sambil menoleh dari satu titik, lalu ulangi sambil berjalan menyamping. Perhatikan posisi tiang di dekatmu terhadap rumah di kejauhan.
 
-Pilih juga **framing**, yaitu seberapa banyak subjek masuk bingkai. Tampilan dari pinggang ke atas disebut medium shot. Untuk menunjukkan ekspresi, pakai close-up agar kepala memenuhi bingkai.`, () => [
+Saat mengatur **framing**, pilih bagian subjek yang ingin kamu tampilkan. Kalau orangnya terlihat dari pinggang ke atas, itu disebut medium shot. Untuk memperlihatkan ekspresi, gunakan close-up agar wajah memenuhi frame.`, () => [
         ['Pan: menoleh ke kanan', studioCamera(78, 68) + fig.line(78, 91, 78, 110) + fig.dot(78, 112, 4, '#394363') +
           studioPath('M57 50Q82 22 116 40', 'none', '#8057e8', 4) + fig.arrow(108, 35, 124, 46)],
         ['Tilt: mendongak', fig.group(82, 77, `<g transform="rotate(-32)">${studioCamera(0, 0)}</g>`) +
@@ -1302,13 +1306,13 @@ Jika kamu hanya ingin memberi kedalaman pada sudut pertemuan dinding dan lantai,
       ['Focal length', 'Panjang fokus lensa, biasanya dalam mm. Pada kamera perspektif dengan sensor tetap, nilai yang lebih besar memberi FOV lebih sempit dan memperbesar tampilan subjek.'],
       ['Jarak fokus', 'Jarak dari kamera ke bidang paling tajam. Mengatur jarak fokus tidak sama dengan mengganti focal length.'],
       ['Depth of field (DoF)', 'Rentang jarak yang tampak cukup tajam di sekitar jarak fokus. Bukaan lensa lebih besar, atau angka f lebih kecil, mempersempit rentang itu jika pengaturan lain tetap.'],
-      ['Clipping', 'Batas dekat dan jauh dari kamera. Objek di luar batas tidak terlihat dalam hasil kamera, meski posisinya masih di dalam bingkai.'],
+      ['Clipping', 'Batas jarak terdekat dan terjauh yang bisa ditampilkan kamera. Objek di luar batas ini tidak terlihat meski masih berada dalam sudut pandang kamera.'],
       ['Zoom', 'Mengubah panjang fokus lensa untuk mempersempit atau memperlebar sudut pandang tanpa memindahkan kamera.'],
       ['Dolly', 'Gerakan memajukan atau memundurkan kamera terhadap subjek.'],
       ['Pan', 'Memutar kamera ke kiri atau kanan tanpa menggeser posisinya.'],
       ['Tilt', 'Memutar kamera untuk mengarah lebih ke atas atau ke bawah.'],
       ['Track', 'Menggeser seluruh kamera ke samping.'],
-      ['Framing', 'Pemilihan bagian adegan yang terlihat dalam bingkai, misalnya tampilan dari pinggang ke atas atau bidikan dekat pada kepala.'],
+      ['Framing', 'Cara menentukan bagian adegan yang masuk frame, misalnya dari pinggang ke atas (medium shot) atau hanya wajah (close-up).'],
       ['Heightfield', 'Peta nilai ketinggian yang membentuk permukaan medan. Pilihan lain untuk membuat perbukitan adalah pola fraktal, dengan bentuk serupa pada beberapa skala.'],
       ['Bidang alpha', 'Bidang sederhana dengan gambar yang mengatur bagian terlihat dan transparan. Berguna untuk daun, awan jauh, atau lapisan efek ombak.'],
       ['HDRI', 'Gambar dengan rentang terang lebar. Panorama HDRI dapat menjadi latar langit sekaligus menyumbang cahaya dari arah yang sesuai.'],
@@ -1317,13 +1321,13 @@ Jika kamu hanya ingin memberi kedalaman pada sudut pertemuan dinding dan lantai,
     ],
     quiz: [
       ['Dua kubus identik berada dalam proyeksi ortografis. Satu kubus dijauhkan lurus dari kamera dan masih dalam batas clipping. Apa yang berubah pada ukurannya di gambar?', 'Ukurannya tetap', 'Ukurannya mengecil', 'Ukurannya membesar', 'Ukurannya bergantung pada jarak fokus', 'Ortografis menjaga ukuran proyeksi ketika jarak berubah. Pada perspektif, kubus yang lebih jauh akan tampak lebih kecil.'],
-      ['Dalam kamera perspektif kamu mengganti 35 mm ke 70 mm tanpa mengubah sensor atau posisi kamera. Apa yang terjadi pada gambar?', 'Sudut pandang menyempit dan subjek tampak lebih besar', 'Sudut pandang melebar dan subjek tampak lebih kecil', 'Sudut pandang tetap, hanya fokus yang berpindah', 'Sudut pandang menyempit, tetapi subjek tetap sama besar', 'Focal length yang lebih panjang memperbesar proyeksi subjek pada ukuran sensor yang sama. Akibatnya, lebih sedikit bagian adegan yang masuk bingkai.'],
+      ['Dalam kamera perspektif kamu mengganti 35 mm ke 70 mm tanpa mengubah sensor atau posisi kamera. Apa yang terjadi pada gambar?', 'Sudut pandang menyempit dan subjek tampak lebih besar', 'Sudut pandang melebar dan subjek tampak lebih kecil', 'Sudut pandang tetap, hanya fokus yang berpindah', 'Sudut pandang menyempit, tetapi subjek tetap sama besar', 'Pada ukuran sensor yang sama, focal length yang lebih panjang membuat subjek tampak lebih besar. Area di sekitarnya yang masuk frame jadi lebih sedikit.'],
       ['Fokus sudah tepat pada mata karakter, tetapi latar masih terlalu tajam. Bagaimana mempersempit rentang tajam tanpa memindah fokus?', 'Perbesar bukaan lensa dengan menurunkan angka f', 'Tutup bukaan lensa dengan menaikkan angka f', 'Pindahkan jarak fokus ke dinding belakang', 'Geser batas clipping jauh mendekati kamera', 'Bukaan yang lebih besar mempersempit DoF, sementara jarak fokus tetap di mata. Clipping memotong yang terlihat, bukan mengaburkannya.'],
       ['Kamu punya gambar yang nilainya mewakili tinggi lembah dan bukit. Cara apa yang mengubah permukaan berdasarkan nilai itu?', 'Pakai gambar sebagai heightfield', 'Pasang gambar sebagai latar HDRI', 'Gunakan gambar sebagai bidang alpha', 'Gunakan gambar untuk menentukan rentang tajam kamera', 'Heightfield membaca nilai peta sebagai ketinggian permukaan. Bidang alpha hanya mengatur bagian bidang yang terlihat.'],
       ['Lantai menyentuh dinding, tetapi sudutnya terlihat datar. Kamu hanya ingin menegaskan celah gelap, bukan menghitung cahaya pantul. Apa pilihannya?', 'Ambient occlusion', 'Global illumination', 'HDRI langit yang lebih terang', 'Bidang alpha untuk seluruh dinding', 'AO menggelapkan area yang terhalang geometri di sekitarnya. GI berguna jika kamu ingin menghitung pantulan dari lantai atau dinding.'],
     ],
     exam: [
-      ['Pada gambar kerja, dua rak identik tampak sama besar, tetapi sisi rak paling kanan terpotong bingkai. Apa yang kamu ubah agar keduanya muat tanpa mengorbankan perbandingan ukuran?', 'Pertahankan ortografis dan naikkan Orthographic Scale', 'Pertahankan ortografis dan naikkan focal length', 'Ganti ke perspektif dan biarkan posisi kamera tetap', 'Pertahankan ortografis dan geser kamera mundur tanpa mengubah skala', 'Skala ortografis yang lebih besar mencakup lebih banyak ruang tanpa membuat rak jauh tampak lebih kecil daripada rak dekat.'],
+      ['Pada gambar kerja, dua rak identik tampak sama besar, tetapi sebagian rak kanan keluar dari frame. Apa yang kamu ubah agar keduanya muat tanpa mengubah perbandingan ukuran?', 'Pertahankan ortografis dan naikkan Orthographic Scale', 'Pertahankan ortografis dan naikkan focal length', 'Ganti ke perspektif dan biarkan posisi kamera tetap', 'Pertahankan ortografis dan geser kamera mundur tanpa mengubah skala', 'Skala ortografis yang lebih besar mencakup lebih banyak ruang tanpa membuat rak jauh tampak lebih kecil daripada rak dekat.'],
       ['Saat kamera bergerak mendekati sepatu, ujungnya tiba-tiba seperti terpotong meski masih di tengah gambar. Pengaturan mana yang diperiksa lebih dulu?', 'Clipping dekat', 'Clipping jauh', 'Jarak fokus', 'Focal length', 'Bidang clipping dekat dapat memotong bagian objek yang terlalu dekat. Salah fokus akan membuatnya kabur, bukan memotongnya.'],
       ['Kamu perlu membuat ratusan daun jauh dan ombak bergaya sederhana tanpa simulasi fluida. Cara mana yang sesuai?', 'Pakai bidang alpha bertekstur untuk daun dan gerakkan pola alpha untuk ombak', 'Modelkan semua daun dari mesh tebal dan jalankan simulasi air penuh', 'Gunakan heightfield untuk daun dan lampu Sun sebagai pola ombak', 'Pakai HDRI untuk daun dan ubah DoF untuk menggerakkan ombak', 'Alpha menyembunyikan bagian bidang di luar bentuk daun. Pada air, pola yang bergerak memberi petunjuk visual ombak dengan geometri sederhana.'],
     ],
@@ -1479,17 +1483,17 @@ Hubungkan gambar itu ke pengaturan Alpha pada material, lalu periksa hasil denga
     title: 'Render & citra digital',
     source: 'PPT L4 hlm. 24–28; 3D Animation Essentials, Bab 3 (hlm. 55–80) dan Bab 7 (hlm. 237–245); Blender Guide hlm. 188–191',
     lessons: [
-      ['Mengapa gambar berbintik?', `Kamu sudah menata bola dan lampunya. Untuk membuat gambar dari kamera, **render engine**, atau mesin render, menghitung bentuk yang terlihat, warna bahan, dan cahaya. **Cycles** di Blender memperkirakan cahaya dengan mencoba banyak jalur cahaya yang berbeda.
+      ['Mengapa gambar berbintik?', `Kamu sudah menata bola dan lampunya. Bagaimana komputer mengubahnya menjadi gambar? **Render engine** adalah bagian dari software 3D yang menghitung apa yang terlihat dari kamera, termasuk bentuk benda, warna bahan, dan pencahayaannya. **Cycles** di Blender memperkirakan pencahayaan dengan mencoba berbagai jalur cahaya.
 
 Setiap percobaan disebut **sampel|Samples**. Dengan sedikit percobaan, dua titik pada bagian bola yang seharusnya sama terang bisa mendapat hasil berbeda. Perbedaan acak itu terlihat sebagai **noise**, yaitu bintik pada gambar.
 
 Makin banyak sampel yang dirata-ratakan, makin stabil perkiraan warna tiap titik, tetapi waktu hitung biasanya bertambah. Pilih 4, 64, lalu 256 sampel pada simulasi bola. Bintik berkurang, sementara ukuran gambar tetap. Simulasi ini tidak menghitung jalur cahaya sungguhan.`, null,
         'Bandingkan 4, 64, dan 256 sampel. Perhatikan bintik pada bola dan di sekitarnya; apakah ukuran gambarnya berubah?', 0],
-      ['Dua cara menghitung gambar', `Bayangkan kamu sedang menata gelas di atas meja. Untuk memeriksa apakah gelas sudah masuk bingkai, pilih **EEVEE** di Blender. Mesin ini memakai **rasterisasi**, yaitu memproyeksikan bidang-bidang model ke titik-titik gambar, lalu menentukan permukaan mana yang terlihat. Kamu bisa mengecek komposisi dan posisi lampu tanpa menunggu lama.
+      ['Dua cara menghitung gambar', `Bayangkan kamu sedang menata gelas di atas meja. Untuk memeriksa apakah gelas sudah terlihat di kamera, pilih **EEVEE** di Blender. EEVEE memakai **rasterisasi**, yaitu memproyeksikan bidang-bidang model ke piksel gambar, lalu menentukan permukaan mana yang terlihat. Kamu bisa mengecek komposisi dan posisi lampu tanpa menunggu lama.
 
-Kalau pantulan di meja atau pembiasan kaca penting, coba **Cycles**. Mesin ini memakai **path tracing**, yaitu mencoba jalur cahaya dari kamera dan mengikuti perubahan arah saat jalur mengenai permukaan. Mesin membandingkan banyak percobaan untuk memperkirakan terang dan warna yang terlihat.
+Kalau pantulan di meja atau pembiasan kaca penting, coba **Cycles**. Dengan **path tracing**, Cycles menelusuri jalur cahaya dari kamera dan mengikuti perubahan arahnya saat mengenai permukaan. Hasil dari banyak jalur dipakai untuk memperkirakan tingkat terang dan warna tiap piksel.
 
-Mulai dengan pratinjau cepat. Saat gelas sudah di tempat yang tepat, bandingkan hasil kedua mesin pada satu bingkai gambar, terutama di tepi kaca dan area pantulannya.`, () => [
+Gunakan EEVEE untuk preview, yaitu melihat hasil sementara. Setelah posisi gelas pas, render satu **frame** yang sama dengan EEVEE dan Cycles. Bandingkan bagian tepi kaca dan pantulannya di meja.`, () => [
         ['Bidang jatuh pada kisi', studioPath('M15 38L63 25L59 75L15 91Z', '#8057e8') +
           fig.arrow(62, 65, 89, 65) + studioGrid(103, 33, 6, 6, 10, '#e4def6') +
           [1,7,8,13,14,15,19,20,21,22,25,26,27,28,29].map(i =>
@@ -1505,7 +1509,7 @@ Mulai dengan pratinjau cepat. Saat gelas sudah di tempat yang tepat, bandingkan 
 
 Namun, garis benang yang halus bisa ikut kabur karena filter perlu menebak mana bintik acak dan mana detail bahan. Bandingkan gambar sebelum dan sesudah penyaringan pada bagian yang sama, dengan ukuran tampilan yang sama.
 
-Kalau bintik hilang tetapi garis kain ikut hilang, tambah sampel pada satu bingkai uji. Periksa apakah garis kembali terbaca setelah disaring. Lakukan uji singkat itu sebelum memakai pengaturan yang sama untuk seluruh animasi.`, () => {
+Kalau garis kain ikut hilang bersama bintik, tambah jumlah sampel dan coba render satu frame dulu. Periksa apakah garis kain masih terlihat setelah denoising sebelum memakai pengaturan yang sama untuk seluruh animasi.`, () => {
         const textile = fig.rect(25, 23, 130, 85, '#ebe3ff', 5);
         const threads = (color, width, step) =>
           Array.from({length: 9}, (_, i) => fig.line(32, 32+i*step, 148, 32+i*step, color, width)).join('') +
@@ -1517,11 +1521,11 @@ Kalau bintik hilang tetapi garis kain ikut hilang, tambah sampel pada satu bingk
           ['Sampel naik, pola utuh', textile + threads('#8057e8', 1.75, 8)],
         ];
       }, 'Bandingkan garis tenun pada tiga gambar. Bintik boleh hilang, tetapi garisnya seharusnya tetap terlihat seperti pada gambar terakhir.', 0],
-      ['Ukuran gambar dihitung dari kisi', `Perbesar tangkapan layar sampai terlihat kotak-kotak warna. Tiap kotak adalah **piksel|Piksel dan resolusi**, satu posisi warna pada gambar. Foto dan hasil render satu bingkai tersusun dari kisi seperti ini. Gambar yang tersusun dari kisi piksel disebut **raster**.
+      ['Apa hubungan piksel dan resolusi?', `Perbesar screenshot sampai terlihat kotak-kotak kecil berwarna. Tiap kotak adalah satu **piksel|Piksel dan resolusi**. Piksel tersusun dalam baris dan kolom seperti petak pada kertas kotak-kotak. Gambar yang tersusun dari piksel disebut **raster**. Foto dan hasil render satu frame termasuk gambar raster.
 
-**Resolusi|Piksel dan resolusi** ditulis sebagai lebar dikali tinggi dalam piksel. Pada 1920 × 1080, setiap bingkai berisi 2.073.600 piksel. Coba tampilkan benda kecil pada gambar beresolusi rendah, lalu perhatikan tepinya saat diperbesar. Lebih sedikit piksel berarti lebih sedikit tempat untuk menggambar detail.
+**Resolusi|Piksel dan resolusi** ditulis sebagai lebar dikali tinggi dalam piksel. Pada 1920 × 1080, setiap frame berisi 2.073.600 piksel. Coba perbesar gambar beresolusi rendah dan lihat tepi bendanya. Makin sedikit piksel yang tersedia, makin sulit menampilkan detail kecil.
 
-Saat masih mengecek posisi benda dan kamera, render pratinjau 1280 × 720. Bentuk bingkainya tetap sama dengan 1920 × 1080, tetapi mesin menghitung lebih sedikit piksel. Naikkan resolusi saat kamu perlu menilai ketajaman hasil akhir.`, () => {
+Saat mengecek posisi benda dan kamera, coba render preview pada 1280 × 720. Perbandingan lebar dan tingginya sama dengan 1920 × 1080, tetapi komputer menghitung lebih sedikit piksel. Naikkan resolusi saat kamu perlu menilai ketajaman hasil akhir.`, () => {
         const raster = (cols, rows, cell) => studioGrid(30, 20, cols, rows, cell, '#e4def6') +
           Array.from({length: rows}, (_, row) => {
             const edge = Math.floor(row * cols / rows);
@@ -1529,10 +1533,10 @@ Saat masih mengecek posisi benda dan kamera, render pratinjau 1280 × 720. Bentu
               fig.rect(30 + col*cell, 20 + row*cell, cell-1, cell-1, '#8057e8', 0)).join('');
           }).join('');
         return [
-          ['Kisi lebih jarang', raster(8, 6, 15)],
-          ['Kisi lebih rapat', raster(16, 12, 7.5)],
+          ['Piksel lebih sedikit', raster(8, 6, 15)],
+          ['Piksel lebih banyak', raster(16, 12, 7.5)],
         ];
-      }, 'Bingkainya sama besar. Kisi yang lebih rapat menggambar garis miring dengan anak tangga yang lebih kecil.', 2],
+      }, 'Kedua gambar ditampilkan sama besar. Pada gambar dengan lebih banyak piksel, tepi garis miring terlihat lebih halus.', 2],
       ['Format yang menjaga latar bening', `Kamu ingin menempelkan hasil render ikon ke atas poster. Aktifkan latar transparan saat membuat gambar dan simpan sebagai **PNG**, singkatan dari Portable Network Graphics, dengan **kanal alpha**. Kanal ini menyimpan seberapa terlihat tiap piksel, jadi poster bisa tampak di sela-sela ikon. PNG menyimpan pola piksel tanpa membuang data.
 
 Untuk foto latar penuh, **JPEG**, dari Joint Photographic Experts Group, biasanya lebih ringkas karena membuang sebagian data gambar. JPEG biasa tidak menyimpan alpha. Pengaturan kualitas tertinggi sekalipun tidak bisa membuat latar tembus pandang.
@@ -1545,14 +1549,14 @@ Kalau warnanya masih perlu kamu olah atau beberapa lapisan render harus digabung
           ['PNG dengan alpha', poster + fig.ball(90, 65, 32, '#8057e8')],
         ];
       }, 'Tanpa alpha, kotak latar gambar menutup garis poster. Dengan alpha, garis poster tetap terlihat di sekeliling ikon.', 1],
-      ['Bingkai terpisah, video belakangan', `Saat membuat animasi, kamu bisa menyimpan setiap bingkai sebagai gambar bernomor. Cara ini disebut **image sequence**. Pilih PNG atau OpenEXR. Kalau komputer berhenti di tengah, cari nomor yang belum ada dan render bagian itu saja. Gambar yang sudah selesai tetap bisa dipakai.
+      ['Render per frame, lalu buat video', `Saat membuat animasi, kamu bisa menyimpan setiap **frame** sebagai gambar bernomor. Rangkaian gambar ini disebut **image sequence**. Pilih PNG atau OpenEXR. Kalau render berhenti di tengah, cari nomor yang belum ada dan render bagian itu saja. Gambar yang sudah selesai tetap bisa dipakai.
 
-Setelah urutannya lengkap, gabungkan gambar dan audio ke berkas **MP4|Kontainer dan codec**, format yang ditetapkan dalam standar MPEG-4 Part 14. MPEG berarti Moving Picture Experts Group. MP4 adalah kontainer, seperti wadah yang membawa video dan audio dalam satu berkas.
+Setelah urutannya lengkap, gabungkan gambar dan audio dalam satu file **MP4|Container dan codec**. MP4 adalah container, yaitu wadah untuk video dan audio. Format ini diatur dalam standar MPEG-4 Part 14. MPEG merupakan singkatan dari Moving Picture Experts Group.
 
-Untuk menulis data video di dalamnya, pilih **H.264|Kontainer dan codec**. Ini codec, yaitu aturan yang dipakai pemutar untuk membaca video dan yang dipakai penyunting untuk menyandikannya. Kalau diminta MP4 dengan H.264, keduanya harus diatur.`, () => {
+Untuk videonya, pilih **H.264|Container dan codec**. H.264 adalah codec yang mengatur cara aplikasi menyimpan dan membaca data video. Jadi, saat ekspor, pilih MP4 di bagian format file dan H.264 di bagian codec video.`, () => {
         const still = (x, y, cx, cy) => fig.rect(x,y,40,35,'#e4def6',2) + fig.dot(x+cx,y+cy,6,'#8057e8');
         return [
-          ['Satu bingkai hilang', still(15,43,13,12) +
+          ['Satu frame hilang', still(15,43,13,12) +
             `<rect x="70" y="43" width="40" height="35" fill="none" stroke="#74688b" stroke-width="2" stroke-dasharray="4 4"/>` +
             still(125,43,27,25) + fig.text(35,98,'1') + fig.text(90,98,'2') + fig.text(145,98,'3')],
           ['Isi nomor yang hilang', still(15,43,13,12) + still(70,43,20,16) + still(125,43,27,25) +
@@ -1562,26 +1566,27 @@ Untuk menulis data video di dalamnya, pilih **H.264|Kontainer dan codec**. Ini c
             studioPath('M52 88H62L67 81L73 94L80 83L86 96L93 82L99 91L105 80L110 89H128', 'none', '#bce6df', 2.5)],
         ];
       }, 'Isi hanya slot kosong nomor 2, tanpa mengulang gambar 1 dan 3. Setelah urutannya lengkap, video dan audio bisa dikemas dalam MP4.', 1],
-      ['Berapa lama menunggu render?', `Satu gambar dalam rangkaian animasi disebut bingkai, atau frame. **FPS** berarti frames per second, jumlah bingkai yang diputar tiap detik. Kalau klip berlangsung 10 detik pada 30 fps, siapkan 10 × 30 = 300 bingkai. Klip 6 detik pada 24 fps berarti 6 × 24 = 144 bingkai.
+      ['Berapa lama menunggu render?', `Satu **frame** adalah satu gambar dalam rangkaian animasi. **FPS** berarti frames per second, yaitu jumlah frame yang diputar tiap detik. Kalau klip berlangsung 10 detik pada 30 fps, siapkan 10 × 30 = 300 frame. Klip 6 detik pada 24 fps berarti 6 × 24 = 144 frame.
 
-Untuk memperkirakan **waktu render**, ukur beberapa bingkai, termasuk yang banyak pantulan dan yang sederhana. Kalau rata-ratanya 20 detik per bingkai, kalikan 300 × 20 = 6.000 detik. Bagi dengan 60: sekitar 100 menit jika dihitung berurutan.
+Untuk memperkirakan **waktu render**, coba render beberapa frame. Pilih adegan sederhana dan adegan dengan banyak pantulan. Kalau rata-ratanya 20 detik per frame, kalikan 300 × 20 = 6.000 detik. Bagi dengan 60: sekitar 100 menit jika semua frame dirender berurutan.
 
-Coba hitung klip lain: 8 detik pada 25 fps, dengan rata-rata 12 detik per bingkai. Hasilnya 200 bingkai dan 2.400 detik, atau 40 menit. Dalam contoh ini, waktu render jauh lebih lama daripada durasi video karena tiap gambar perlu dihitung dulu.`, () => [
+Coba hitung klip lain: 8 detik pada 25 fps, dengan rata-rata 12 detik per frame. Hasilnya 200 frame dan 2.400 detik, atau 40 menit. Dalam contoh ini, waktu render jauh lebih lama daripada durasi video karena tiap gambar perlu dihitung dulu.`, () => [
         ['10 detik pada 30 fps', [[17,1],[62,2],[129,10]].map(([x,n]) =>
           studioGrid(x, 26, 5, 6, 6, '#8057e8') + fig.text(x+14.5, 82, String(n), 15)).join('') +
           fig.text(111, 80, '…', 16) + fig.text(90, 109, '10 × 30 = 300', 17)],
-        ['20 detik per bingkai', studioGrid(27, 33, 5, 6, 6) + fig.text(42, 87, '300', 15) +
+        ['20 detik per frame', studioGrid(27, 33, 5, 6, 6) + fig.text(42, 87, '300', 15) +
           fig.text(84, 87, '×', 20) +
           fig.dot(126, 50, 27, '#e4def6') + fig.dot(126, 50, 22, '#fff') +
           fig.line(126, 50, 126, 35, '#394363', 2) + fig.line(126, 50, 138, 57, '#394363', 2) +
           fig.dot(126, 50, 3, '#394363') + fig.text(126, 87, '20', 15) +
           fig.text(90, 114, '6.000 ÷ 60 = 100', 17)],
-      ], 'Setiap kelompok mewakili 30 bingkai dalam satu detik; detik 3 sampai 9 tidak digambar. Kalikan 300 bingkai dengan 20 detik, lalu ubah 6.000 detik menjadi 100 menit.', 2],
+      ], 'Setiap kelompok mewakili 30 frame dalam satu detik. Detik ke-3 sampai ke-9 tidak ditampilkan. Kalikan 300 frame dengan 20 detik, lalu ubah 6.000 detik menjadi 100 menit.', 2],
     ],
     terms: [
-      ['Render engine', 'Bagian perangkat lunak yang menghitung piksel akhir dari kamera, geometri, material, dan pencahayaan adegan.'],
-      ['EEVEE', 'Mesin render Blender yang memakai rasterisasi, yaitu memproyeksikan geometri ke piksel. Cocok untuk iterasi cepat.'],
-      ['Cycles', 'Mesin render Blender yang memakai path tracing, yaitu menyampel jalur cahaya untuk memperkirakan pantulan, pembiasan, dan pencahayaan tidak langsung.'],
+      ['Render engine', 'Bagian dari software 3D yang menghasilkan gambar berdasarkan kamera, bentuk objek, material, dan pencahayaan.'],
+      ['Frame', 'Satu gambar dalam animasi atau video. Saat diputar berurutan, gambar-gambar ini memberi kesan bergerak.'],
+      ['EEVEE', 'Render engine di Blender yang memakai rasterisasi untuk memproyeksikan geometri ke piksel. Cocok untuk preview cepat.'],
+      ['Cycles', 'Render engine di Blender yang memakai path tracing untuk menelusuri jalur cahaya dan memperkirakan pantulan, pembiasan, serta pencahayaan tidak langsung.'],
       ['Samples', 'Jumlah percobaan yang dipakai untuk memperkirakan nilai warna piksel. Pada path tracing, lebih banyak percobaan biasanya memberi estimasi yang lebih stabil.'],
       ['Noise', 'Bintik atau fluktuasi acak pada hasil render yang bisa muncul karena estimasi pencahayaan belum cukup stabil.'],
       ['Denoising', 'Proses pembersihan bintik pada hasil render. Periksa detail halus karena filter bisa ikut mengaburkannya.'],
@@ -1590,19 +1595,19 @@ Coba hitung klip lain: 8 detik pada 25 fps, dengan rata-rata 12 detik per bingka
       ['JPEG', 'Format gambar yang menekan ukuran dengan membuang sebagian data gambar. Cocok untuk foto tanpa transparansi.'],
       ['OpenEXR', 'Format gambar yang bisa menyimpan rentang terang luas dan beberapa lapisan data render untuk pengolahan lanjutan.'],
       ['Kanal alpha', 'Data opasitas per piksel yang menentukan bagian gambar yang terlihat saat ditumpuk dengan latar lain.'],
-      ['Kontainer dan codec', 'Kontainer seperti MP4 membungkus aliran video dan audio dalam satu berkas. Codec seperti H.264 menyandikan dan membaca data video.'],
+      ['Container dan codec', 'Container seperti MP4 menyatukan video dan audio dalam satu file. Codec seperti H.264 mengatur cara data video disimpan dan dibaca.'],
       ['FPS', 'Frames per second: jumlah frame untuk satu detik pemutaran. Pada durasi tetap, FPS lebih besar berarti lebih banyak frame yang perlu dirender.'],
-      ['Image sequence', 'Rangkaian berkas gambar bernomor, satu per frame. Frame yang gagal bisa dirender ulang sendiri sebelum urutan digabung menjadi video.'],
+      ['Image sequence', 'Urutan file gambar bernomor, satu per frame. Kalau satu frame gagal, kamu cukup merender ulang frame itu sebelum membuat video.'],
       ['Rasterisasi', 'Cara memetakan bidang 3D ke kisi piksel dan memilih permukaan yang terlihat pada tiap bagian gambar.'],
       ['Path tracing', 'Cara memperkirakan warna piksel dengan mencoba jalur cahaya dan mengikuti pantulan atau pembiasannya.'],
       ['Raster', 'Gambar berupa susunan piksel dengan jumlah baris dan kolom tertentu.'],
-      ['Waktu render', 'Untuk render berurutan: jumlah bingkai dikali waktu rata-rata per bingkai. Bagi hasil dalam detik dengan 60 untuk mengubahnya ke menit.'],
+      ['Waktu render', 'Untuk render berurutan, kalikan jumlah frame dengan waktu rata-rata per frame. Bagi hasil dalam detik dengan 60 untuk mengubahnya ke menit.'],
     ],
     quiz: [
-      ['Kamu perlu mengecek posisi kamera dan lampu sambil sering mengubah pengaturan. Mesin mana yang cocok untuk pratinjau cepat?', 'EEVEE', 'Cycles dengan sampel tinggi', 'Cycles dengan semua efek akhir aktif', 'Cycles pada resolusi akhir', 'EEVEE mengutamakan kecepatan lewat rasterisasi. Simpan pengujian terperinci dengan Cycles untuk saat kamu perlu menilai efek pencahayaan atau pantulan yang lebih rumit.'],
+      ['Kamu masih sering mengubah posisi kamera dan lampu. Render engine mana yang cocok untuk preview cepat?', 'EEVEE', 'Cycles dengan sampel tinggi', 'Cycles dengan semua efek akhir aktif', 'Cycles pada resolusi akhir', 'EEVEE mengutamakan kecepatan lewat rasterisasi. Gunakan Cycles saat kamu perlu memeriksa pencahayaan atau pantulan yang lebih rumit.'],
       ['Pada dua render Cycles dengan pengaturan lain sama, apa dampak yang biasanya terlihat saat jumlah sampel dinaikkan?', 'Bintik berkurang dan render lebih lama', 'Bintik berkurang dan resolusi naik', 'Bintik bertambah tetapi render lebih cepat', 'Bintik tetap sama karena jumlah piksel tetap', 'Lebih banyak sampel menstabilkan perkiraan warna pada piksel yang sama. Resolusi tidak berubah, tetapi menghitung sampel tambahan membutuhkan waktu.'],
       ['Render ikon perlu ditempel di atas berbagai latar tanpa kotak berwarna di sekelilingnya. Ekspor mana yang tepat?', 'PNG dengan kanal alpha', 'PNG tanpa kanal alpha', 'JPEG berkualitas maksimum', 'JPEG dengan ukuran gambar lebih besar', 'Kanal alpha menyimpan opasitas piksel. PNG tanpa alpha tidak menyimpan transparansi per piksel, dan JPEG biasa tidak memiliki kanal itu.'],
-      ['Tim meminta hasil video MP4 dengan H.264. Apa bedanya kedua istilah itu?', 'MP4 kontainer; H.264 codec video', 'MP4 codec video; H.264 kontainer', 'MP4 menentukan resolusi; H.264 menentukan FPS', 'Keduanya nama lain untuk format gambar per frame', 'MP4 mengemas aliran data dalam berkas, sedangkan H.264 menentukan cara data videonya ditulis dan dibaca.'],
+      ['Tim meminta hasil video MP4 dengan H.264. Apa bedanya kedua istilah itu?', 'MP4 adalah container, H.264 adalah codec video', 'MP4 adalah codec video, H.264 adalah container', 'MP4 menentukan resolusi; H.264 menentukan FPS', 'Keduanya nama lain untuk format gambar per frame', 'MP4 mengemas video dan audio dalam satu file, sedangkan H.264 menentukan cara data video disimpan dan dibaca.'],
       ['Animasi 6 detik diputar pada 24 fps. Berapa frame yang dibutuhkan?', '144 frame', '24 frame', '30 frame', '180 frame', 'Setiap detik membutuhkan 24 frame. Kalikan 6 dengan 24 untuk mendapatkan 144 frame.'],
     ],
     exam: [
@@ -1675,7 +1680,7 @@ const PART_C = [
 Di **timeline**, garis waktu bernomor di bawah area kerja, pindah ke frame 25. Geser bola ke kanan dan simpan posisi lagi. Kalau bola diam saat diputar, cek apakah kedua posisi benar-benar tersimpan pada frame berbeda.
 
 **Interpolasi** menentukan posisi bola di sela kedua keyframe. Dengan Linear, bola menempuh jarak yang sama tiap frame. Constant menahannya di kiri sampai frame 25, lalu langsung memindahkannya ke kanan.`,
-        null, 'Lab memakai frame 1–31. Geser Waktu dari 1 sampai 31 dengan Linear, lalu ulangi dengan Bézier dan Konstan. Kapan bola mulai berpindah pada masing-masing pilihan?', 0],
+        null, 'Di sini rentangnya frame 1–31. Geser slider Waktu dari 1 sampai 31 dengan Linear, lalu ulangi dengan Bézier dan Constant. Kapan bola mulai bergerak pada tiap pilihan?', 0],
       ['Atur cara bola berangkat dan berhenti', `Di **Graph Editor**, buka kurva posisi mendatar bola. **Function curve** ini menunjukkan waktu pada sumbu mendatar dan posisi pada sumbu tegak. Bagian datar berarti posisi tetap; bagian yang lebih curam berarti bola menempuh jarak lebih jauh dalam waktu yang sama.
 
 Ganti garis Linear dengan **Bézier**, kurva yang kelengkungannya bisa kamu atur. Ratakan kurva di dekat kedua ujung tanpa menggeser keyframe. Bola akan berangkat pelan, melaju, lalu melambat sebelum tiba. Gerak ini disebut slow-in dan slow-out atau ease in dan ease out.
@@ -1730,7 +1735,7 @@ Putar sketsa sebagai **animatic**, video kasar dengan durasi tiap gambar dan sua
             <path d="M115 64q19-28 37-8" fill="none" stroke="#8057e8" stroke-width="2" stroke-dasharray="4 3"/>
             <path d="M19 96h12l4-6 5 12 5-8 5 2h18l3-4 5 8 5-4h21m7 0h51" fill="none" stroke="#19ac91" stroke-width="2.5"/>`],
         ], 'Storyboard menyusun tindakan dari kiri ke kanan. Animatic memberi gambar papan petunjuk waktu lebih lama dan menaruh suara pada garis di bawahnya.', 1],
-      ['Bagi pekerjaan film dalam tiga tahap', `**Pipeline animasi** menyelaraskan orang, komputer, program, dan jadwal seperti jalur perakitan mobil. Beane menekankan praproduksi sebagai tahap terpenting dan biasanya terlama. Pakai pedoman produksi, daftar status aset, bagan Gantt berupa batang jadwal, dan papan tugas; samakan penamaan berkas agar versi tidak tertukar.
+      ['Bagi pekerjaan film dalam tiga tahap', `**Pipeline animasi** adalah alur kerja yang mengatur siapa mengerjakan apa, software dan komputer yang dipakai, serta jadwal tiap tahap. Beane menekankan praproduksi sebagai tahap terpenting dan biasanya terlama. Siapkan panduan produksi, daftar status aset, papan tugas, dan Gantt chart, yaitu diagram batang yang menunjukkan jadwal pekerjaan. Sepakati cara menamai file agar versinya tidak tertukar.
 
 Saat produksi, **layout** menata tokoh dan kamera untuk animatic 3D. Dari sketsa desain tokoh, tim membuat model abu-abu, memberi tekstur, memasang kontrol gerak, menganimasikan, menambah efek 3D dan lampu, lalu menghasilkan gambar lewat **rendering**. Lecture 6 menekankan pentingnya rendering untuk tampilan akhir.
 
@@ -1920,25 +1925,25 @@ Nyalakan **Adaptive Domain** agar ruang hitung mengikuti kepulan tanpa menghitun
             <path d="M80 83V66h-9V48h9v-9h9v-9h27v9h9v9h-18v9H98v9h-9v17Z" fill="#8057e8" opacity=".65"/>
             <path d="M89 100q-16-8 1-24 0 9 8 12 11 11-9 12Z" fill="#fa7554"/>`)],
         ], 'Sel besar menyederhanakan tepi asap menjadi undakan besar. Sel kecil menangkap lekukan yang lebih halus, dengan lebih banyak sel untuk dihitung.', 1],
-      ['Sematkan kain sebelum meniupnya', `Untuk membuat bendera di depan rumah, pilih **Cloth**, simulasi khusus kain yang menghubungkan titik-titiknya seperti pegas. Bagi kain menjadi petak kecil supaya bisa berlipat. Masukkan titik di tepi dekat tiang ke **Pin Group**, kelompok titik yang ditahan. Tambahkan Wind, gaya yang mendorong kain dari satu arah.
+      ['Kunci tepi bendera dengan Pin Group', `Untuk membuat bendera di depan rumah, pilih **Cloth**, simulasi kain yang menghubungkan titik-titiknya seperti pegas. Bagi kain menjadi petak kecil supaya bisa berlipat. Masukkan titik di tepi dekat tiang ke **Pin Group**, kelompok titik yang ditahan agar tetap di tempat. Tambahkan Wind untuk memberi efek angin dari satu arah.
 
 Supaya kain tidak menembus kursi, aktifkan **Collision** pada kursi. Kalau dua lipatan kain sendiri masih saling menembus, aktifkan **Self Collision** pada kain; menambah Collision pada kursi tidak menyelesaikan benturan itu.
 
 Soft Body lebih cocok untuk jeli, otot atau lemak yang lentur, walaupun bisa juga dipakai untuk kain. Kalau jeli hanya naik-turun di sekitar tempat awal, cek Goal. Kalau jeli ambruk terlalu cepat, turunkan Mass, nilai yang menentukan seberapa berat tiap titik.`,
         ()=>[
-          ['Tanpa titik semat',`<path d="M38 22v86m-13 0h26" fill="none" stroke="#394363" stroke-width="5" stroke-linecap="round"/>
+          ['Tanpa Pin Group',`<path d="M38 22v86m-13 0h26" fill="none" stroke="#394363" stroke-width="5" stroke-linecap="round"/>
             <path d="M52 52q28 24 65 13l17 30q-44 18-76-8Z" fill="#8057e8" stroke="#394363" stroke-width="2"/>
             <path d="M58 65q37 20 65 10M63 76q37 21 66 10m-49-19 6 32m13-28 6 28" stroke="#c8b7ff" stroke-width="1.7" fill="none"/>`+fig.arrow(146,48,146,92,'#fa7554')],
           ['Tepi menempel',`<path d="M38 22v86m-13 0h26" fill="none" stroke="#394363" stroke-width="5" stroke-linecap="round"/>
             <path d="M38 31q44 24 116-2l5 36q-72 30-121 2Z" fill="#8057e8" stroke="#394363" stroke-width="2"/>
             <path d="M38 43q54 27 118-2M38 55q54 28 119-2M67 42l2 38m22-37 2 38m23-42 4 39m15-44 5 40" stroke="#c8b7ff" stroke-width="1.7" fill="none"/>
             <circle cx="38" cy="31" r="5" fill="#ffb42b"/><circle cx="38" cy="49" r="5" fill="#ffb42b"/><circle cx="38" cy="67" r="5" fill="#ffb42b"/>`+fig.arrow(90,99,147,94,'#19ac91')],
-        ], 'Bendera tanpa semat jatuh menjauhi tiang. Titik kuning menahan satu tepi bendera kedua, sementara sisi bebas tetap berkibar.', 2],
+        ], 'Tanpa Pin Group, bendera jatuh. Titik kuning menunjukkan bagian yang tetap menempel pada tiang saat sisi lainnya berkibar.', 2],
       ['Uji efek per lapisan, lalu simpan', `Untuk hujan yang jatuh di genangan, kamu bisa memakai **Dynamic Paint** dalam mode Waves. Jadikan permukaan genangan Canvas, bidang yang menerima perubahan, dan tetes sebagai Brush, benda yang memicunya. Putar beberapa frame: riak seharusnya muncul dari titik yang disentuh, bukan dari seluruh genangan.
 
 Pecah efek yang rumit menjadi bagian yang mudah diuji. Untuk dinding runtuh, simulasikan bongkahan besar dulu, lalu pecahan sedang dan debu. Cek masing-masing agar kamu tahu bagian mana yang perlu diperbaiki jika ada yang janggal.
 
-Jika geraknya sudah pas, lakukan **Bake** untuk merekam hasil ke **cache**, tempat menyimpan posisi atau bentuk tiap frame. Coba putar ulang benderamu. Kalau kamu ingin mengganti Pin Group setelah hasil terkunci, pilih Free Bake dulu, ubah titik semat, lalu Bake lagi.`,
+Jika geraknya sudah pas, pilih **Bake** untuk merekam hasil ke **cache**, tempat menyimpan posisi atau bentuk tiap frame. Coba putar ulang simulasi benderamu. Kalau ingin mengubah titik yang ditahan, pilih Free Bake, edit Pin Group, lalu jalankan Bake lagi.`,
         ()=>[
           ['Tetes menyentuh bidang',`<path d="M18 91l37-29 103 20-37 29Z" fill="#b5ddff" stroke="#3888e8" stroke-width="2.5" stroke-linejoin="round"/>
             <path d="M86 78V38" stroke="#394363" stroke-width="2" stroke-dasharray="4 4"/>
@@ -1999,9 +2004,9 @@ Jika geraknya sudah pas, lakukan **Bake** untuk merekam hasil ke **cache**, temp
     lessons: [
       ['Pilih detail yang terlihat dari kamera', `Pohon di dekat kamera memenuhi layar: rantingnya masih terlihat, jadi pakai LOD0, versi paling rinci. Saat pohon tinggal sebesar ibu jari di layar, LOD1 cukup. LOD2, untuk tampilan yang lebih kecil lagi, bisa menyisakan batang dan gumpalan daun.
 
-**LOD** berarti Level of Detail, tingkat kerincian. Mesin game atau engine memilih versi berdasarkan ukuran objek di layar. Sebagai perkiraan awal, coba kurangi poligon sekitar 50% per tingkat. Pertahankan **siluet**, yaitu garis luar pohon, agar pohon tidak tampak mendadak berubah bentuk.
+**LOD** berarti Level of Detail, yaitu tingkat detail model. **Game engine** seperti Unity memilih versi model berdasarkan ukuran objek di layar. Sebagai perkiraan awal, coba kurangi jumlah poligon sekitar 50% per tingkat. Pertahankan **siluet**, yaitu garis luar pohon, agar pohon tidak tampak mendadak berubah bentuk.
 
-Berbeda dengan film yang gambarnya disiapkan sebelum ditonton, game harus menggambar secara **real-time**, saat pemain menggerakkan kamera. Materi kuliah memakai sasaran 30–60 FPS (frames per second atau bingkai per detik) pada perangkat tujuan.`,
+Gambar film bisa disiapkan sebelum ditonton. Saat pemain menggerakkan kamera, game harus menampilkan gambar baru secara **real-time**. Materi kuliah memakai target 30–60 FPS (frames per second), artinya perangkat perlu menampilkan 30–60 frame tiap detik.`,
         null, 'Pilih LOD 0, LOD 1, lalu LOD 2 pada model yang sama. Bandingkan jumlah segitiga dan tepi bola: tingkat mana yang masih terlihat bulat ketika ukurannya kecil?', 0],
       ['Rencanakan aset sampai siap dimainkan', `**Pipeline game** adalah alur kerja dari gagasan sampai rilis. Saat praproduksi, tulis GDD (Game Design Document), dokumen aturan dan tujuan permainan, lalu tetapkan art direction atau arah visual dan daftar aset. Misalnya, peti tua harus selaras dengan lorong gelap, tetapi pengaitnya tetap terlihat supaya pemain tahu peti bisa dibuka.
 
@@ -2078,7 +2083,7 @@ Kalau engine mendukung **ORM**, simpan Occlusion di kanal merah, Roughness di hi
 
 Kalau pola yang kamu perlukan berupa garis panjang, misalnya lis di tepi peti, buat **trim sheet**. Gambar ini berisi pita-pita pola yang bisa dipakai berulang.
 
-Kedua cara itu memungkinkan beberapa peti memakai material yang sama. Jika mesin game dapat menggambar peti bersama-sama, jumlah **draw call**, yaitu perintah menggambar ke unit pemroses grafis (GPU), bisa berkurang.`,
+Kedua cara itu memungkinkan beberapa peti memakai material yang sama. Kalau **game engine** bisa menggambar peti-peti itu sekaligus, jumlah **draw call** bisa berkurang. Satu draw call adalah satu perintah menggambar yang dikirim ke GPU, bagian komputer yang memproses grafis.`,
         ()=>[
           ['Gambar terpisah',`<rect x="31" y="21" width="42" height="36" rx="4" fill="#8057e8" stroke="#394363" stroke-width="2"/>
             <path d="M35 31h34m-34 8h34m-34 8h34" stroke="#c3a9fb" stroke-width="2"/>
@@ -2125,6 +2130,7 @@ Catat juga FPS, memori tekstur, ukuran paket, jumlah segitiga, dan kelompok peri
       ['ORM', 'Occlusion, Roughness, Metallic. Tiga peta data disimpan pada kanal warna berbeda dalam satu tekstur; teknik ini disebut channel packing.'],
       ['Draw call', 'Perintah ke unit pemroses grafis untuk menggambar. Jumlahnya dapat turun jika beberapa objek digambar bersama dengan material yang sama.'],
       ['Frame time', 'Waktu untuk menyelesaikan satu frame, diukur dalam milidetik. Nilai tinggi berarti gambar selesai lebih lambat.'],
+      ['Game engine', 'Software untuk membuat dan menjalankan game. Unity, Unreal Engine, dan Godot termasuk contohnya.'],
       ['Trim sheet', 'Gambar berisi pita pola yang dapat dipakai berulang pada tepi model.'],
       ['Instancing', 'Menggambar banyak salinan dari data model yang sama di beberapa posisi.'],
       ['Baked lighting', 'Pencahayaan yang dihitung dan disimpan sebelum permainan dijalankan.'],
@@ -2155,14 +2161,14 @@ Impor satu model sebagai percobaan, lalu bandingkan tinggi dan arah lampunya den
         null, 'Bergantian pilih Blender dan Unity, lalu putar pandangan. Kubusnya tetap tegak; huruf sumbu mana yang menunjuk ke atas pada masing-masing mode?', 0],
       ['Ekspor pintu dari titik putar yang tepat', `Coba putar daun pintu di Blender sebelum ekspor. **Pivot** adalah titik yang menjadi pusat putaran; origin adalah titik acuan bawaan objek. Tempatkan origin di engsel, lalu uji putaran. Kalau daun pintu berputar dari tengah, membetulkan sumbu atas tidak akan memindahkan porosnya.
 
-Pilih **OBJ** (Wavefront Object) untuk bentuk statis seperti tiang. Pilih **FBX** (Filmbox) jika kerangka dan animasi harus ikut ke Unity atau Unreal. Untuk web dan Godot, pilih format ringan **glTF|glTF dan GLB** (GL Transmission Format) atau bentuk binernya, GLB, yang dapat mengemas data dalam satu berkas.
+Pilih **OBJ** (Wavefront Object) untuk bentuk statis seperti tiang. Pilih **FBX** (Filmbox) jika kerangka dan animasi harus ikut ke Unity atau Unreal. Untuk web dan Godot, pilih format ringan **glTF|glTF dan GLB** (GL Transmission Format) atau bentuk binernya, GLB, yang bisa mengemas data dalam satu file.
 
 Sebelum ekspor, sisihkan objek dan material tak terpakai. Periksa normal, arah hadap tiap bidang, dan UV, peta peletakan tekstur. Beri nama jelas agar program tujuan dan rekan tim mudah mengenali bagian-bagiannya.`,
         ()=>[
           ['Poros di tengah',prodDoor(false)],
           ['Poros di engsel',prodDoor(true)],
         ], 'Titik merah menandai poros, dan garis putus-putus menunjukkan pintu saat tertutup. Pindah poros ke tepi agar pintu membuka dari sisinya.', 0],
-      ['Pasangkan tekstur setelah model masuk', `Simpan model dan gambar teksturnya di folder **Assets** proyek Unity. Seret model dari jendela Project ke scene, ruang tempat objek dipasang. Kalau batu sudah tegak dan ukurannya benar tetapi warnanya polos, pilih material batu dan sambungkan gambar warna ke masukan Base Color yang sesuai pada shader, aturan yang menghitung penampilannya.
+      ['Pasang tekstur setelah impor', `Simpan model dan file teksturnya di folder **Assets** proyek Unity. Tarik model dari panel Project ke scene, tempat kamu menata objek. Kalau batu sudah tegak dan ukurannya benar tetapi masih polos, pilih material batu. Pasang tekstur warna di slot Base Color atau Albedo, tergantung shader yang kamu pakai. Shader menentukan bagaimana permukaan batu terlihat.
 
 Periksa **sRGB**, singkatan dari standard RGB (red, green, blue), cara standar menyimpan warna. Aktifkan untuk gambar warna dasar; nonaktifkan untuk peta data seperti roughness, peta kekasaran. Tandai normal map sebagai Normal Map agar Unity membacanya sebagai data arah permukaan.
 
@@ -2171,11 +2177,11 @@ Atur **compression** untuk menghemat memori sesuai perangkat dan **mipmap**, ver
           ['Model tanpa tekstur',fig.box(88,69,91,53,22,'#aaa4bc')+`<path d="M49 45l21-12m10 12 14-12m16 12 17-12" stroke="#cfc9db" stroke-width="2"/>`],
           ['Model dengan pola bata',fig.box(88,69,91,53,22,'#fa7554')+`<path d="M43 60h90m-90 17h90m-72-34v17m35-17v17m21 0v17m-38-17v17m-22 0v18m43-18v18m33-35 22-14m-22 31 22-14m-10-31v19m4 10v16" stroke="#ffe1cb" stroke-width="2" fill="none"/>`],
         ], 'Ukuran dan posisi model sama. Pola bata baru terlihat setelah tekstur dipasang ke material yang dipakai model.', 1],
-      ['Beri dinding batas, simpan lampu sebagai templat', `Dinding yang terlihat di scene belum tentu menahan pemain. Tambahkan **Collider**, bentuk batas yang dibaca sistem fisika Unity, misalnya Box Collider pada dinding lurus. Mulai **Play Mode** untuk menjalankan adegan dan coba berjalan lurus ke dinding. Kalau pemain masih menembusnya, cek apakah collider aktif, tepat ukuran, dan bukan hanya pemicu tanpa tabrakan.
+      ['Collider untuk dinding, Prefab untuk lampu', `Dinding yang terlihat di scene belum tentu menahan pemain. Tambahkan **Collider**, batas fisik yang dikenali Unity. Untuk dinding lurus, coba Box Collider. Masuk ke **Play Mode** dan berjalanlah ke arah dinding. Kalau pemain masih bisa menembusnya, cek ukuran Collider, pastikan komponennya aktif, dan matikan Is Trigger agar dinding bisa menahan pemain.
 
-Untuk lima lampu lorong yang sama, siapkan satu model beserta komponen cahaya dan setelannya. Seret objek dari Hierarchy, daftar benda di scene, ke folder proyek untuk membuat **Prefab**, templat yang bisa dipasang ulang.
+Untuk membuat lima lampu lorong yang sama, siapkan satu model beserta komponen cahaya dan pengaturannya. Tarik objek dari Hierarchy, daftar objek di scene, ke folder proyek di panel Project. Unity akan membuat **Prefab**, yaitu template objek yang bisa kamu pakai berulang kali.
 
-Tempatkan salinannya di beberapa lorong. Saat templat berubah, salinan yang tidak punya setelan pengganti ikut diperbarui. Aset dengan beberapa tingkat detail juga bisa menyimpan LOD Group, pengatur pergantian versi, di prefab.`,
+Tempatkan salinannya di beberapa lorong. Kalau kamu mengubah warna lampu pada Prefab, semua salinan ikut berubah kecuali yang warnanya sudah kamu atur sendiri. Prefab juga bisa menyimpan LOD Group untuk mengatur kapan model berganti tingkat detail.`,
         ()=>[
           ['Dinding tanpa batas fisik',`<path d="M78 37h28v59H78Z" fill="#8057e8" opacity=".65" stroke="#394363" stroke-width="2.5"/>
             <path d="M78 55h28m-28 15h28m-28 14h28" stroke="#dacefc" stroke-width="2"/>`+
@@ -2206,7 +2212,7 @@ Di Unity, pilih **Humanoid atau Generic|Humanoid dan Generic** sesuai bentuknya:
 
 Atur pilihan gerak di **Animator Controller**, peta keadaan atau state machine. Hubungkan keadaan diam ke jalan dengan syarat kecepatan pemain bertambah, dan buat jalan kembali ke diam saat kecepatan nol. Untuk aksi seperti lompat, serang, kena pukul, dan mati, tambahkan keadaan yang sesuai.
 
-Uji apakah gerak cepat terbaca saat dicoba langsung. Bila model bergeser terlalu jauh, cek **root motion**, pilihan agar perpindahan posisi berasal dari gerak akar animasi, bukan semata dari kode.`,
+Coba jalankan animasi dan amati gerakan yang cepat. Kalau karakter melangkah terlalu jauh, cek **root motion**. Saat fitur ini aktif, Unity bisa memakai perpindahan dari animasi untuk menggerakkan karakter di scene. Periksa apakah kode juga menggeser karakter pada saat yang sama.`,
         ()=>[
           ['Diam, kaki sejajar',`<path d="M40 111h102" stroke="#394363" stroke-width="2.5" stroke-linecap="round"/>
             <circle cx="91" cy="28" r="13" fill="#8057e8" stroke="#394363" stroke-width="2.5"/>
@@ -2263,17 +2269,17 @@ Saat memasang model pintu baru di sambungan dua bagian, jalankan **Play Mode** d
       ['Humanoid dan Generic', 'Tipe rig di Unity. Humanoid memetakan tubuh mirip manusia; Generic cocok untuk susunan tulang nonhumanoid.'],
       ['Animation clip', 'Potongan animasi yang bisa diputar sendiri, misalnya satu putaran siklus jalan.'],
       ['Animator Controller', 'Pengatur kapan satu clip diputar atau beralih ke clip lain, misalnya dari diam ke jalan.'],
-      ['Prefab', 'Templat objek Unity yang menyimpan komponen dan pengaturannya untuk dipakai lagi.'],
+      ['Prefab', 'Template objek di Unity yang menyimpan komponen dan pengaturannya agar bisa dipakai berulang kali.'],
       ['Mixamo', 'Alat untuk menyiapkan rig dan animasi karakter humanoid dengan cepat saat membuat prototipe.'],
       ['Play Mode', 'Mode untuk menjalankan scene di Unity dan mencoba perilakunya seperti pemain.'],
       ['Console', 'Panel Unity yang menampilkan pesan, peringatan, dan kesalahan program.'],
       ['Apply Scale dan Rotation', 'Menyatukan ukuran dan putaran objek saat ini dengan data model, sehingga nilai skala kembali ke 1 dan rotasi ke 0 tanpa mengubah tampilannya saat itu.'],
-      ['glTF dan GLB', 'glTF berarti GL Transmission Format, format pertukaran 3D untuk pemuatan yang efisien. GLB adalah versi binernya; data bisa tersimpan bersama dalam satu berkas.'],
+      ['glTF dan GLB', 'glTF berarti GL Transmission Format, format untuk bertukar model 3D agar model cepat dimuat. GLB adalah versi binernya yang bisa mengemas data dalam satu file.'],
       ['sRGB', 'Standard Red Green Blue, cara standar menyimpan dan membaca warna. Peta angka seperti kekasaran tidak perlu dibaca sebagai warna sRGB.'],
       ['Compression', 'Pemampatan tekstur agar lebih hemat ruang dan memori, dengan konsekuensi mutu yang bergantung pada format dan setelannya.'],
       ['Mipmap', 'Salinan bertingkat dari tekstur yang makin kecil. Engine memilih salinan yang sesuai ketika objek tampak lebih kecil.'],
       ['Automatic Weights', 'Perkiraan awal seberapa kuat setiap tulang memengaruhi titik mesh. Bobot tetap harus diperiksa pada pose uji.'],
-      ['Root motion', 'Perpindahan atau putaran objek yang berasal dari gerak akar pada potongan animasi.'],
+      ['Root motion', 'Gerak atau rotasi karakter di scene yang mengikuti gerakan titik acuan utama (root) dalam animation clip.'],
       ['PrototypeHouse', 'Nama scene yang dibuka di Unity untuk mengikuti demo Hollow House, dari briefing Endless sampai pulang ke teras.'],
       ['PCG', 'Procedural content generation, pembuatan isi game dengan aturan. Hollow House merakit denah dari bagian-bagian rumah yang bisa dipakai ulang.'],
       ['Seed', 'Angka awal pengacakan. Jika aturan, setelan, dan versi program sama, memakai seed yang sama menghasilkan urutan pilihan yang sama.'],
@@ -2281,9 +2287,9 @@ Saat memasang model pintu baru di sambungan dua bagian, jalankan **Play Mode** d
     quiz: [
       ['Tiang sejajar sumbu Z di Blender. Setelah konversi yang benar, sumbu apa yang sejajar dengan tiang tegak di Unity?', 'Y', 'Z', 'X', 'Tidak sejajar dengan sumbu mana pun', 'Blender dan Unity memakai sumbu atas yang berbeda. Benda tetap tegak, tetapi sumbu tingginya menjadi Y di Unity.'],
       ['Ekspor tokoh yang akan membawa tulang dan siklus jalan ke Unity. Pilih format apa?', 'FBX', 'OBJ', 'PNG tekstur', 'Prefab sebagai format ekspor Blender', 'FBX dapat mengangkut mesh, kerangka, dan animasi, sedangkan OBJ hanya membawa geometri statis dan data permukaannya.'],
-      ['Model batu sudah tegak dan ukurannya benar, tetapi warna teksturnya belum muncul. Apa yang dicek?', 'Hubungan tekstur dengan material batu', 'Sumbu Up pada berkas ekspor', 'Tipe rig pada batu', 'Ketebalan Collider', 'Model dapat terimpor tanpa tekstur yang tersambung. Pasangkan tekstur ke material yang digunakan model.'],
+      ['Model batu sudah tegak dan ukurannya benar, tetapi warna teksturnya belum muncul. Apa yang dicek?', 'Hubungan tekstur dengan material batu', 'Sumbu Up pada file ekspor', 'Tipe rig pada batu', 'Ketebalan Collider', 'Model bisa masuk tanpa tekstur yang tersambung. Pasang tekstur pada material yang dipakai model.'],
       ['Dinding terlihat, tetapi pemain menembusnya saat berjalan. Komponen mana yang pertama kamu cek?', 'Collider dinding', 'Animation clip pemain', 'Tekstur dinding', 'Pengaturan Forward saat ekspor', 'Unity memakai collider sebagai batas fisik. Mesh yang tampak di layar belum tentu memiliki batas itu.'],
-      ['Lima lampu lorong harus memakai model dan pengaturan yang sama. Apa yang sebaiknya dibuat?', 'Prefab lampu', 'Animation clip gabungan', 'Lima berkas OBJ dengan nama berbeda', 'Rig Humanoid untuk semua lampu', 'Prefab menyimpan model beserta komponen dan pengaturannya untuk ditempatkan berulang kali.'],
+      ['Lima lampu lorong harus memakai model dan pengaturan yang sama. Apa yang sebaiknya dibuat?', 'Prefab lampu', 'Animation clip gabungan', 'Lima file OBJ dengan nama berbeda', 'Rig Humanoid untuk semua lampu', 'Prefab menyimpan model beserta komponen dan pengaturannya untuk ditempatkan berulang kali.'],
     ],
     exam: [
       ['Setelah impor, daun pintu berputar di tengah meski modelnya tegak dan ukurannya benar. Apa yang dibetulkan?', 'Geser pivot ke engsel', 'Tukar sumbu Up dan Forward', 'Perkecil faktor skala impor', 'Tambahkan material pada engsel', 'Pivot merupakan acuan putar. Memindahkannya ke engsel membuat pintu berayun dari sisi yang benar.'],
@@ -3064,7 +3070,7 @@ const labs = [
   [['Perspektif','Ortografis'],'Kubus jauh terlihat lebih kecil','Ukuran kedua kubus tetap sama'],
   [['Keramik','Logam'],'Geser untuk mengatur kekasaran'],
   [['4 sampel','64 sampel','256 sampel'],'Simulasi noise: bandingkan jumlah sampel'],
-  [['Linear','Bézier','Konstan'],'Geser waktu dari bingkai 1 ke 31'],
+  [['Linear','Bézier','Constant'],'Geser slider Waktu dari frame 1 ke 31'],
   [['Rigid body','Soft body'],'Benturan di 65% · Bentuk tetap','Benturan di 65% · Bola memipih'],
   [['LOD 0','LOD 1','LOD 2'],'Detail tinggi','Detail sedang','Detail rendah'],
   [['Blender','Unity'],'Z mengarah ke atas','Y mengarah ke atas']
@@ -3267,7 +3273,7 @@ function flatLab(root,i){
   const prompt=root.closest('figure').querySelector('figcaption span');
   if(i===0)prompt.textContent='Pilih 2D, lalu 3D. Di gambar mana jendela samping terlihat? Perangkat ini menampilkan gambar tetap.';
   if(i===1)prompt.textContent='Ganti pilihan Vertex, Edge, dan Face. Beberapa bagian kubus tersembunyi di belakang sehingga tidak semuanya bisa dihitung dari satu gambar.';
-  if(i===3)prompt.textContent='Geser pengatur Tinggi dinding. Amati bagian yang naik dan lantai yang tetap di tempat.';
+  if(i===3)prompt.textContent='Geser slider Tinggi dinding. Amati bagian yang naik dan lantai yang tetap di tempat.';
   if(i===10)prompt.textContent='Bandingkan garis luar pada ketiga tingkat detail. Gambar datar ini menyederhanakan bentuk model.';
   if(i===11)prompt.textContent='Pilih Blender, lalu Unity. Bandingkan huruf pada panah yang menunjuk ke atas.';
   root.querySelector('[data-tool=full]').hidden=true;
